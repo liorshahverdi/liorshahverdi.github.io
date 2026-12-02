@@ -1,74 +1,565 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
-/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Length 13473
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 41.28 791.4098 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.2 Tm /F2 18.8 Tf 20 TL 175.9314 0 Td (LIOR SHAHVERDI) Tj T* -175.9314 0 Td ET
+Q
+Q
+q
+1 0 0 1 41.28 779.6098 cm
+q
+.133333 .133333 .133333 rg
+BT 1 0 0 1 0 1.5 Tm /F2 8.8 Tf 10.3 TL 90.073 0 Td (Senior Software Engineer | Healthcare AI, LLMOps, Clinical Evaluation Systems) Tj T* -90.073 0 Td ET
+Q
+Q
+q
+1 0 0 1 41.28 768.9598 cm
+q
+.133333 .133333 .133333 rg
+BT 1 0 0 1 0 1.2 Tm /F1 7.95 Tf 9.15 TL 59.97292 0 Td (liorshahverdi@gmail.com | linkedin.com/in/lior-shahverdi | liorshahverdi.github.io | \(516\) 423-0035 | Queens, NY) Tj T* -59.97292 0 Td ET
+Q
+Q
+q
+1 0 0 1 41.28 766.2598 cm
+Q
+q
+1 0 0 1 35.28 750.5098 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1.55 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.4 Tm /F2 9.2 Tf 10.6 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.333333 .333333 .333333 RG
+.55 w
+n 0 0 m 524.7156 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 41.28 748.5598 cm
+Q
+q
+1 0 0 1 41.28 719.3998 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 20.98 Tm /F1 8.18 Tf 9.72 TL -0.064332 Tw (Senior Software Engineer with deep experience building production healthcare AI systems, LLM evaluation infrastructure, and scalable clinical) Tj T* 0 Tw (data platforms. Strong fit for senior AI/backend roles requiring reliable LLM workflows, safety-oriented model routing, ground-truth evaluation,) Tj T* (EHR data pipelines, and cross-functional ownership in high-stakes healthcare environments.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 35.28 703.6498 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1.55 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.4 Tm /F2 9.2 Tf 10.6 TL (CORE SKILLS) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.333333 .333333 .333333 RG
+.55 w
+n 0 0 m 524.7156 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 41.28 701.6998 cm
+Q
+q
+1 0 0 1 35.28 622.6598 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 69.76 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 1.2 Tm /F2 7.88 Tf 9.08 TL (Healthcare AI / LLMOps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 102.96 60.68 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 10.28 Tm /F1 7.88 Tf 9.08 TL (Azure Prompt Flow, MLflow, multi-step clinical AI workflows, prompt/model versioning, model comparison,) Tj T* (safety-oriented routing, clinical decision support, MCP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 50 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 1.2 Tm /F2 7.88 Tf 9.08 TL (Evaluation / Safety) Tj T* ET
+Q
+Q
+q
+1 0 0 1 102.96 40.92 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 10.28 Tm /F1 7.88 Tf 9.08 TL (ground-truth datasets, failure/mismatch analysis, alignment metrics, uncertainty handling, abstention/escalation patterns,) Tj T* (longitudinal behavior monitoring) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 30.24 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 1.2 Tm /F2 7.88 Tf 9.08 TL (Data / ML Platforms) Tj T* ET
+Q
+Q
+q
+1 0 0 1 102.96 21.16 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 10.28 Tm /F1 7.88 Tf 9.08 TL (Databricks, Unity Catalog, Airflow, Spark/PySpark, Delta Lake, EHR transaction ingestion, experiment logging, drift) Tj T* (analysis, vector search) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 10.48 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 1.2 Tm /F2 7.88 Tf 9.08 TL (Backend / Cloud) Tj T* ET
+Q
+Q
+q
+1 0 0 1 102.96 1.4 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 10.28 Tm /F1 7.88 Tf 9.08 TL (Python, Scala, Java, JavaScript, FastAPI, Flask, Django, REST, GraphQL, RabbitMQ, Postgres, Redis, Cassandra;) Tj T* (Azure AI Foundry, Azure SDK, AWS EC2/S3/RDS/DynamoDB) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 35.28 606.9098 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1.55 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.4 Tm /F2 9.2 Tf 10.6 TL (SELECTED PROJECTS) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.333333 .333333 .333333 RG
+.55 w
+n 0 0 m 524.7156 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 41.28 604.9598 cm
+Q
+q
+1 0 0 1 41.28 556.3598 cm
+q
+BT 1 0 0 1 9.5 40.42 Tm -6.1 0 Td 9.72 TL /F2 8.18 Tf .066667 .066667 .066667 rg (DevMemoryIndex) Tj /F1 8.18 Tf ( \227 github.com/liorshahverdi/devmemoryindex \227 Built a persistent developer memory layer that captures workflow) Tj T* 6.1 0 Td (knowledge from git commits, terminal history, markdown notes, meetings, browser activity, and AI-agent sessions. Implements) Tj T* (LanceDB-backed hybrid semantic/keyword retrieval, rich metadata, context-building for LLM prompts, a 21-command Typer CLI, FastAPI) Tj T* (REST API, background daemon, git hooks, and 19 Claude Code MCP tools for agent memory, planning, scoring, graph traversal, and) Tj T* (store-health analysis.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.28 525.8198 cm
+q
+BT 1 0 0 1 9.5 20.98 Tm -6.1 0 Td 9.72 TL /F2 8.18 Tf .066667 .066667 .066667 rg (Markdown Notes) Tj /F1 8.18 Tf ( \227 https://github.com/liorshahverdi/markdown-notes \227 Built a local-first markdown knowledge system with vault browsing,) Tj T* 6.1 0 Td (source ingestion, Mermaid-aware editing, semantic search, and RAG-powered chat over a document corpus using SvelteKit, TypeScript,) Tj T* (Ollama, and local embeddings; designed around private/offline knowledge retrieval rather than cloud-hosted note storage.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.28 495.2798 cm
+q
+BT 1 0 0 1 9.5 20.98 Tm -6.1 0 Td 9.72 TL /F2 8.18 Tf .066667 .066667 .066667 rg (voice-news) Tj /F1 8.18 Tf ( \227 https://github.com/liorshahverdi/voice-news \227 Built a privacy-first news-to-audio pipeline that concurrently aggregates RSS,) Tj T* 6.1 0 Td (Hacker News, and Reddit, deduplicates overlapping stories, generates podcast-style scripts with a local LLM, and synthesizes speech with) Tj T* (on-device TTS, creating an end-to-end offline AI content workflow.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.28 464.7398 cm
+q
+BT 1 0 0 1 9.5 20.98 Tm -6.1 0 Td 9.72 TL /F2 8.18 Tf .066667 .066667 .066667 rg (PhysIQ) Tj /F1 8.18 Tf ( \227 Built an offline-first fitness coaching system with Rust TUI and Kotlin Android clients, voice-input) Tj T* 6.1 0 Td (meal/exercise tracking, local LLM recommendations, GPS activity logging, and LAN-based device sync; emphasizes private) Tj T* (health-adjacent data handling and local AI inference.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 35.28 447.6098 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1.55 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.4 Tm /F2 9.2 Tf 10.6 TL (PROFESSIONAL EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.333333 .333333 .333333 RG
+.55 w
+n 0 0 m 524.7156 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 41.28 445.6598 cm
+Q
+q
+1 0 0 1 35.28 435.8398 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 1.4 Tm /F2 8.42 Tf 9.82 TL (Johns Hopkins Medicine \227 Senior Machine Learning Engineer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 377.7952 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 1.4 Tm /F1 8.42 Tf 9.82 TL 72.50441 0 Td (Dec 2022 \226 Present) Tj T* -72.50441 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 41.28 416.3998 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9.5 11.26 Tm /F1 8.18 Tf 9.72 TL -6.1 0 Td (\177 Designed end-to-end ML/LLM evaluation frameworks for clinical decision-support systems across antimicrobial stewardship and VTE) Tj T* 6.1 0 Td (workflows, spanning data ingestion, experimentation, metric definition, evaluation, and stakeholder reporting.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.28 395.5798 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9.5 11.26 Tm /F1 8.18 Tf 9.72 TL -6.1 0 Td (\177 Built ground-truth generation and schema-standardization pipelines that transform annotated clinical outputs into reusable experimentation) Tj T* 6.1 0 Td (datasets for LLM benchmarking, prompt iteration, and deterministic indicator alignment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.28 374.7598 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9.5 11.26 Tm /F1 8.18 Tf 9.72 TL -6.1 0 Td (\177 Developed multi-step clinical AI experimentation pipelines using Azure Prompt Flow and MLflow, including prompt-driven evaluation,) Tj T* 6.1 0 Td (decision-tree routing logic, model/prompt versioning, cost-aware execution, and repeatable failure analysis.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.28 353.9398 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9.5 11.26 Tm /F1 8.18 Tf 9.72 TL -6.1 0 Td (\177 Led integration and evaluation of John Snow Labs annotation workflows, modeling annotation lifecycle states, extracting normalized ground) Tj T* 6.1 0 Td (truth, and balancing manual labeling, pre-annotation, and LLM-assisted labeling strategies.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.28 333.1198 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9.5 11.26 Tm /F1 8.18 Tf 9.72 TL -6.1 0 Td (\177 Own evaluation strategy for healthcare AI systems: labeling fidelity, citation quality, mismatch analysis, uncertainty handling,) Tj T* 6.1 0 Td (abstention/escalation patterns, and longitudinal monitoring of model behavior and drift.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.28 312.2998 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9.5 11.26 Tm /F1 8.18 Tf 9.72 TL -6.1 0 Td (\177 Architect Databricks, Unity Catalog, Spark/PySpark, Delta Lake, Azure SQL, blob storage, and Airflow pipelines for EHR ingestion, clinical) Tj T* 6.1 0 Td (feature extraction, downstream logging validation, and LLM/ML analytics.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.28 291.4798 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9.5 11.26 Tm /F1 8.18 Tf 9.72 TL -6.1 0 Td (\177 Serve as technical bridge across ML, data engineering, clinical, and compliance stakeholders; participate in SIP reviews, code reviews,) Tj T* 6.1 0 Td (architecture review, and prioritization for internally developed AI systems.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.28 270.6598 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9.5 11.26 Tm /F1 8.18 Tf 9.72 TL -6.1 0 Td (\177 Selected to lead radiology de-identification initiative, owning technical direction and implementation planning for privacy-sensitive clinical) Tj T* 6.1 0 Td (AI/data workflows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 35.28 259.4598 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 1.4 Tm /F2 8.42 Tf 9.82 TL (Critical Mention \227 Team Lead) Tj T* ET
+Q
+Q
+q
+1 0 0 1 377.7952 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 1.4 Tm /F1 8.42 Tf 9.82 TL 67.35137 0 Td (Apr 2019 \226 Dec 2022) Tj T* -67.35137 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 41.28 249.7398 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9.5 1.54 Tm /F1 8.18 Tf 9.72 TL -6.1 0 Td (\177 Promoted to Team Lead to define architecture, manage release engineering, and mentor distributed backend/infrastructure engineers.) Tj T* 6.1 0 Td ET
+Q
+Q
+q
+1 0 0 1 41.28 228.9198 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9.5 11.26 Tm /F1 8.18 Tf 9.72 TL -6.1 0 Td (\177 Designed fault-tolerant Python/RabbitMQ microservices and Flask REST APIs powering low-latency real-time search and high-throughput) Tj T* 6.1 0 Td (partner data ingestion.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.28 208.0998 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9.5 11.26 Tm /F1 8.18 Tf 9.72 TL -6.1 0 Td (\177 Implemented ML pipelines for entity deduplication and metadata extraction across large-scale unstructured text datasets, improving data) Tj T* 6.1 0 Td (quality for search and analytics workflows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.28 187.2798 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9.5 11.26 Tm /F1 8.18 Tf 9.72 TL -6.1 0 Td (\177 Engineered resilient streaming pipelines consuming third-party SDKs and high-velocity partner APIs for real-time audience analytics;) Tj T* 6.1 0 Td (automated AWS SDK provisioning to reduce release friction.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 35.28 176.0798 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 1.4 Tm /F2 8.42 Tf 9.82 TL (TechnoFist.fm \227 Web Developer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 377.7952 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 1.4 Tm /F1 8.42 Tf 9.82 TL 66.87985 0 Td (Nov 2017 \226 Jan 2020) Tj T* -66.87985 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 41.28 166.3598 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9.5 1.54 Tm /F1 8.18 Tf 9.72 TL -6.1 0 Td (\177 Built a proprietary CMS optimized for media tracking, editorial workflows, and community-driven content organization.) Tj T* 6.1 0 Td ET
+Q
+Q
+q
+1 0 0 1 35.28 155.1598 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 1.4 Tm /F2 8.42 Tf 9.82 TL (Violerts.com \227 Software Engineer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 377.7952 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 1.4 Tm /F1 8.42 Tf 9.82 TL 67.35137 0 Td (Mar 2018 \226 Jun 2018) Tj T* -67.35137 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 41.28 145.4398 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9.5 1.54 Tm /F1 8.18 Tf 9.72 TL -6.1 0 Td (\177 Developed JavaScript ingestion interfaces for real-time city-agency feeds and ArcGIS-based spatial data visualization.) Tj T* 6.1 0 Td ET
+Q
+Q
+q
+1 0 0 1 35.28 134.2398 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 1.4 Tm /F2 8.42 Tf 9.82 TL (NYC Department of Buildings \227 Data Analyst) Tj T* ET
+Q
+Q
+q
+1 0 0 1 377.7952 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 1.4 Tm /F1 8.42 Tf 9.82 TL 67.35137 0 Td (Dec 2015 \226 Apr 2017) Tj T* -67.35137 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 41.28 124.5198 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9.5 1.54 Tm /F1 8.18 Tf 9.72 TL -6.1 0 Td (\177 Modeled operational metrics from Oracle data warehouses to build optimized executive dashboard infrastructure.) Tj T* 6.1 0 Td ET
+Q
+Q
+q
+1 0 0 1 35.28 107.3898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1.55 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.4 Tm /F2 9.2 Tf 10.6 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.333333 .333333 .333333 RG
+.55 w
+n 0 0 m 524.7156 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 41.28 105.4398 cm
+Q
+q
+1 0 0 1 41.28 95.71976 cm
+q
+BT 1 0 0 1 0 1.54 Tm 9.72 TL /F2 8.18 Tf .066667 .066667 .066667 rg (The College at Brockport, State University of New York) Tj /F1 8.18 Tf ( \227 Bachelor of Science \(B.S.\) in Computer Science) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 5 0 obj
 <<
-/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+/F1 6 0 R
+/F2 7 0 R
 >>
 endobj
 6 0 obj
 <<
-/Author (\(anonymous\)) /CreationDate (D:20260611122455-04'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260611122455-04'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Lior Shahverdi Resume - Healthcare AI Targeted) /Trapped /False
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/Count 1 /Kids [ 4 0 R ] /Type /Pages
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 4899
+/Author (\050anonymous\051)
+/CreationDate (D\07220260611122455\05504\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220260611122455\05504\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Lior Shahverdi Resume \055 Healthcare AI Targeted)
+/Trapped /False
 >>
-stream
-Gau`W>BedlZ[L0'kf:nM7Nd8lI!PO8+UJJ-NlB4dAt>HI7V\%)P+'c%LKWf\T3^8)+bOW@Y;f,)`!5%tX*3l9<NWN/#CgU`YFdLl2J;FO2R=D^?S]6+p"4Z7`q)-=^Tl%O4kk"3CbW/s?=u+576&jqa0O57>]//;`//<%i-l0BLXqRTk]H$;p;"(*?+Yl5joKfjSQsu)n)NZQ5K5VuPMb$j0/ih`f"->HD"rUs#BgMF<kl)\ZFfaamJf;UbcNEPL=mTJ9;[\0<bKc:L3Xu&AB$aB/FIa0fJm/*W=TsE5P@tD\-RNZp2k>lVUO5K3^7'9EKipVO4ecqj,t4@9UWB7$^'NC\se\)CfUG-20,>(.cYH:%<+<ZCLl*N/^#/;UOb4Abedg?.h?p8&Qo\DH^4(K[X=KN?*O?0"Aqc5gJQ\%1L'OOl@d0Reg`/dEa_BL8%u][mJb_p=O66?3h<F3YJ-5fUi=N=TCqL<>Oq"Sqj(aCh`TV8ePWec\IW.F6+<WKko9\)L#%.qYe:AZ,KhgGkgPOJ?Jf#$++)l*lLK&>]\dA.e!kYXNCA63It,/:\gC7#5Ar`u+Ud_pV!='KF.Jm[Yh_K,`6;/(H,(<2+g*kJL,j"0XR<$A8uI_7"1J5NJ#,o\_BfC;6d$NcYRHcJ=o`6NfBqS8h%NA!LY/puLc#k'efp#?l3k$KUDWK'Z#qCGdT6_d2KOT63ZV2F0X497-s^FI0/?d3B&\L61gi=AM(`>SI$7Wsb<*kRJ/=`X@pU]tQK/hQMG3$WbG\hDL?7.[dn+o&rEFjMAMP#]bJ`:LP`_)rLa.%lZK4hn\'%n1_6f^c7Bp]$>#ZXHQH2>0\@O51eHoI=[kqd7<d8#]KTjQi\)WN.9H+eMnVC0*H9H^(o=VI^;rnkCKY0q]dOA@0q(.J*@4O#+/So7u9Ve-`lUkPWDEWN\H`>EW>5d=(9o\bFRkaLu:Sq(ZB4XKO[ecc>kb7H)<o8=V&,JhIrq#]Z+`RU"BX4Qm<.;A*&Zfh+im@b[*QK)k=W_O0AhkSDc>^i%HY/fIK61SSR7u08HOkLrYh=,tIO8W26pM_i\4SG1[?1`1F]hr/+-`B"[OMIQ2\:g'c_A(/rVbNNZ_i1>+T.%5`:@r^Q<=6@cEA>_98C'K*uC/r0"77H9Ka/R*k9YoOV,,o+%-dQ.,aD;<#D<D-W-K)_@OI"4Po34ECV"N'EPF+'NsMW.r^<c$6H%_QA+7_=S\=;&C$H*f+s6+eOnH+-q"7_Y(IF@-_mC=;^3=k&b6AcAV/hUP*kcrBQUMfhN&&c"jpj"OCZrXOWOse@pAYJoCU.TO:;T-obN#T*A6!MF*nWo3:o&MFKTigqJH+UX+$YE$PC;E.Cf5-&_e*>:NPqC-!Q42$%c#D'fk&eV.(-LdB]\qYm^+lpk;TtT)%=Y!PhlbcXhn[!cVbYZ&RaCQGG<=P7[XWf3`HSO<!?o=ARQs^+oY6IMT%O%I[.-S6hu/INS0O*<-gN=7V%#N4o#nqiL>jpgo>DI'JKbfp<@q/b<G:OlG5jOJSD9k;a/#j6p`\CJG#_]r+QJ[YV9d`k2#)?iT/kn[[-B]'YspYC3ZMGp4oe%NMgY9h'OlI;AJ=Mc4OV*M:Zu(CX=/-iE\EFL^5meSWIf;:k2>h-,RQCDiiC!ibl--<koAf"F=KId4(0Q_][p$s>)=1Qfap4%TPE9eEnYc+[ar*G</]LI1CP^"0##LeXTrO6CV4nenIZJt[!*V,L%pZ.b"9iX;X0Ahi3&6P8m@q0YoEC0iE&jnF'qDf8R"(Q2ZIfFh(SerXPl&J72d3Dfo!i`VF@R"/BBe:]B<"X,i;K!Z3+/McNESkBd(!CQ*tnoW=>/$^oH3@QFmi(:57KrPl'Zqi]hio7&9Wo/D]>AtTtCQWQaL#9TZ>M'I[->B/gp4Ru)6]r?_l3-47;"ANnX"Nh>\u(WnQNnd4+QX@jN3&Ida^+)Y8Y*Q&.?q56V)'!aKb+k&c[l8?3MD\HVHC8s?mK%_Jt8[hTGi@r;T?7n\mDfTaU.V?WNJm7?g/BWk[4UhAZApI9t9;f7Y/0?9@qh(bW]?;)a$3b27+IAF59[+*7(r@pm2]ma70!ke&g]aG!.uO++Lql?Arh%pHE\/#psL@UF\'AE8%!^G@.q*gMkYl)Hkd<ZHU\4mH!REc8._O7mW'6<Y52/9=kO(7_Ej@DGEF'f()RH^mn3b+u]X4(.c2>MMP*2bFFjiFQOak$Lp+XjV*(mqS.ntSoB*F[BquL,$B_Pd$VR8P3+0Sn/SSC[EbKU019"sQdgF@emF'"A\8:k,,Zh`TmWsRb(4n9mP.$60Qmj<]b*ebn9UJSaN,1"<8>/(&'>Xdef]S4e1+u:Bbeb$4#Lh$;npO36mgb7^S%8Npb6>>Sp/%8&pImQ;V^C.;J?Aq)i=hD(5SVga!gTE=pfQ!f5$6t\MPL26gBP&*F?q)#=G-ffqJf!<QoLn:4m)O))DZQV?g9FrIaG,[1H^oFeVQ6i+TWWc0*rd_Y#_$$(SL@*HXQ)VCJK1"LMO@)IQ[0pX*+;+c5%,MtM5&bpQk))!A80R0iL@.T0p](<QMOH,#L:2^Qb:s#s;/r@A=]a%fJ:8]UtE1_L=`UC)<E\h8oY?mhVm[eM1)FE2t8f"Y3Q:ra!$7WJKqWtkj4qf(rQlEr-sab&dA-+#*klBsm]eG_NVP'+ig]M1TA_:?ccik]!W=!C@57+DJ.\:UFpV+WKR"Rt(-Ut6PB-HX#1W]:"Hlg`51I!IpT8`a0[kLP9K#Q0,p_sRp1na(/,\!tA2*8MVDeW&I8P$sfcO)b\Oj_P.7nL8_unBG3YVXQ1i'Zrch5Wt`e4PYR?2&NmLM[d')$lq<ngZeC2m'mTj#f1N%cp#'2Ka<dk'CblH5MAl"(tnk#O*?GACg>eGFMPL]jKJ8bJ7dBRB7hUFe+VXKG+%kg&6\9*lsQ@41?4m>_M`6.E@7O(+GoUb,/W"mK\@SG1J^Wm5N^unH>/CKf=J?<3W<E%XbX)l1]h`a0[-&nS'>[WU#B`7irDuC#r38T4N@8(BY6EOjUc)D^Gd#c1.eY#Zg\N+(<qWNWG#]=0sdEc_Q612bopbXJnn3(E%5Pd8BJ.;S*09M+gM#%=0q?Y7ik-p)H#$rrrRQd;K8Za>W2[7.ZCdheUc*7%9a\R"[*W$"B;m4UTC5.++V5`=%C!mmXiJkTmP(!\6G<%#Lc\\phIS_V1)ZMgEAPO'gTi.qTtg"_qe<V'q#W`pllIKo$,stD-Yp;aSI;kX0VYmnB5)_!-CL//qhr;(r*]El+1/9e:$Eq9]:CB;QLdEDpXML16M\#Tn[2Y^;qg8e%l5c.*lT&Y7J\$;YXIgC.h0QS61E$($3gW=TUGZK?*;j3t-g87.%qs7uuo`F_GniJ0X1a&Xrn7Xkc?=9f&?JGclc,6%(5aTXo?$.eot*]3WUg?eP$PG>0JdennEY5IbG%YME*B&\4A8&Un9'rAWN+^3O+<rSY3^d,@LWf;>ojbcZ.7CBBCMQ)Nm!MMGm!HIU]X@l^`pZDZoF6'?]5SsVH$0kN<g8t'oU@_&F@<&4j/F6Wro;%RFsh2okZ?.>Er9/&c5W'dHfSP>:M5XOt9.b>QB&dA#,hO[GaQpL=6;=2_7,Hi\qT#`g_3!^^S6qu`!n3Z_b$Bc8hW2^/49#Z/3;eDpC"<0if3,99=q)_sr7=uZ_Ou+UrhW,RX]89Kom*hK)qXact.fb[/okF82BQ!n0U69VU*"cWa\"XTJC5ppni_`2V3fQ;L=*&JB`P=**'=$Il)BM9Z=<X/<i!1OuP%7p<MI;#1FT]D\=G3PWI"DXk@SQi!28V3'Dh`V]0@`#a'm1SFh4=W>l(kGu>`6P*(=7%k<pq=ra$6fi3@>r2:M-%#FgEm%/4>Efq"Do^F>a#JeTL9ITQ93V6W[cYFB;E63-AGHs6LtINRJh(Agu'AVrdWd(S4Tj8H[;mJ+Q$L#[i9S3n!4Tj_?sb,j4/N2%V/BO2,*&7F.\s8bY)\Q*g"p\PceGK3N3FA(g,UXjLpBIGNs9C$^a901NXH(/424[As`nVHUAI*#eVs=%cUVDlal5e(!e\3<ld.f7HDc)q`#I4Dpk?'4qHMY#K>H'HsKW<VYJlM:`MJc<bR9PheAfX7P%c?#QMEWos,0Q#a4`2J/KpG?(+Z%4/,e-g')S[&Bu:.#2QM!0T=NnK%\o09_m*jZW7(.C75K::79@&cNicdseZZK?!Q[Q2Fb/A*?o(5Z!FVRBA&>@oW?UQYBd+mtrgAJehd)93\^t%SNUN4tXJMNWLJO@Y[1:D6%m.C6-#S5`<fP-E9/)m9Vo..ArYYMQ-S7./b/0/5`T6ND6Mup7Q>H#/=2+js7&!4fHM,-<`\6,8PF.qbp!prOt.B4'^h?9=Z2X)/'WX`)@;2c;$dqSUEmom!a#.q/o)9[uDS/H6BaS'^IQ9aYaO8W-9NV,pJ.i@gl*OA#SUaif+/mPa+g3'n8(IW&>f0[c488!5Cl[%+\\8Z@?l-njc)7;WR-A@6L"6IoGtUegrV[C6kQE>FDKe0<87BSnn"*\RsO>UNZ+AluZ*K"\\9AIEj'4<3H?gM3gO3RPN91I[G@lD^@os6ASV+"K!CYGqRsb4j3Z?>6:.@T#42hs(W&^:&gW,.j<O6;_OB+Wkh'm$^%@QA)#PT1UZi4Kue=]QMZjAn/9<:dHC]e+ar;2m:>goTmh.G$LEMi7<_^%mnf<19qA,0kI\QdB)]<6POi`:Go#b[h>R;.lbH<6T=ZO2^A.[)F?[7Hr(5X^G%\iGLIXiemP(Zt9A]]`=O\Od]?r_Ol'7\s(,QXQfNBR">Q#VG7oN;(8ZBfeat0@?V7:#b6H(##Qp0PZ#gUTV>gM#ef@RKEQ=kXEN@#q61-t/c;U$3:o.#+Ys$?!fP5~>endstream
 endobj
 xref
 0 9
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000524 00000 n 
-0000000592 00000 n 
-0000000905 00000 n 
-0000000964 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000341 00000 n 
+0000013867 00000 n 
+0000013908 00000 n 
+0000014015 00000 n 
+0000014127 00000 n 
 trailer
 <<
-/ID 
-[<bc326a24367200499edc39425959d468><bc326a24367200499edc39425959d468>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 6 0 R
-/Root 5 0 R
 /Size 9
+/Root 1 0 R
+/Info 8 0 R
+/ID [ <bc326a24367200499edc39425959d468> <bc326a24367200499edc39425959d468> ]
 >>
 startxref
-5954
+14483
 %%EOF
