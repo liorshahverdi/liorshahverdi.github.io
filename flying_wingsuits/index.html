@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>Flying Wingsuits · Razor Gorge</title>
-  <script type="module" crossorigin src="./assets/index-CGnm5ar1.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BUVD17Ky.css">
+  <script type="module" crossorigin src="./assets/index-QV3uecob.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D8SbezSe.css">
 </head>
 <body>
   <canvas aria-hidden="true"></canvas>
@@ -52,14 +52,14 @@
         <label id="launch-label">Launch<select id="launch-type"><option value="cliff">Cliff · Free run</option><option value="scramble">Rock scramble</option><option value="helicopter">Helicopter</option><option value="plane">Airplane</option><option value="balloon">Balloon</option><option value="formation">Formation</option></select></label>
         <label>Conditions<select id="weather"><option value="clear">Clear</option><option value="thermal">Thermals</option><option value="storm">Storm</option><option value="snow">Snow</option><option value="fog">Fog</option><option value="sunset">Sunset</option><option value="night">Night</option></select></label>
         <label><input type="checkbox" id="simulation"> Body control · Q / E / X / C</label>
-        <label><input type="checkbox" id="manual"> Manual chute · P / R3</label>
+        <label id="manual-label" hidden><input type="checkbox" id="manual" checked> Manual chute · Explore</label>
         <small id="manual-note"></small>
       </div>
       <div><div id="career"></div><button id="club-open">Multiplayer &amp; daily race →</button><small>Race a friend’s ghost or join a LAN room with standard race settings.</small></div>
     </div>
     <div class="deck-foot"><button id="restore">Race defaults</button><button id="apply">Apply →</button></div>
   </dialog>
-  <button id="deploy" hidden>Deploy · P</button><div id="rush" hidden></div>
+  <button id="deploy" hidden>Deploy ↓</button><div id="rush" hidden></div>
   <main>
     <div id="instruments" hidden>
       <div id="markers"></div>
