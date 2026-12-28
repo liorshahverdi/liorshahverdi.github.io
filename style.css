@@ -416,6 +416,22 @@ button {
 }
 
 /* ========== CAROUSEL ========== */
+.project__eyebrow {
+  color: #93baff;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.project__reel {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: #111;
+}
+
 .carousel {
   position: relative;
   overflow: hidden;
