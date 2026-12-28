@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>Flying Wingsuits · Razor Gorge</title>
-  <script type="module" crossorigin src="./assets/index-QV3uecob.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D8SbezSe.css">
+  <script type="module" crossorigin src="./assets/index-C9u__J28.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BcTCLoh0.css">
 </head>
 <body>
   <canvas aria-hidden="true"></canvas>
@@ -30,7 +30,7 @@
       <optgroup id="scenic-tour" label="Scenic · easier layouts · assisted turns"></optgroup>
       <optgroup id="original-tour" label="Original tour · assisted turns"></optgroup>
     </select>
-    <nav><button id="tilt" aria-pressed="false">Tilt</button><label><input id="motion" type="checkbox"> Steady camera</label><a href="./credits.txt" target="_blank" rel="noopener">Credits ↗</a></nav>
+    <nav><label><input id="motion" type="checkbox"> Steady camera</label><a href="./credits.txt" target="_blank" rel="noopener">Credits ↗</a></nav>
   </header>
   <dialog id="tour-map" aria-label="Tours">
     <div class="tour-head"><div><small id="tour-count"></small><div class="tour-tabs"><button id="mountains-tab">Mountains</button><button id="world-tab">World map</button></div></div><button id="tour-close">Close ×</button></div>
@@ -146,6 +146,10 @@
       <div id="route-tip" hidden></div>
       <button id="next-level" hidden></button>
       <div id="results"></div>
+      <aside id="landing-brief" aria-label="How to land">
+        <div><strong>After the final gate</strong> <span class="pull-touch">Swipe down on the right half of the screen to open your parachute, or tap <b>Deploy</b>.</span><span class="pull-keys">Press <b>P</b> to deploy your parachute.</span><span class="pull-pad">Click <b>R3</b> to deploy your parachute.</span></div>
+        <div><strong>At 8 m</strong> Hold <b class="pull-touch">Flare</b><b class="pull-keys">Space</b><b class="pull-pad">LT</b> until touchdown.</div>
+      </aside>
       <button id="start"><span>View launch</span> <kbd>Enter</kbd> <i>➜</i></button>
       <button id="practice-landing" hidden>Practice landing</button>
       <button id="retry">Restart</button>
@@ -156,7 +160,6 @@
     </article>
   </main>
   <footer>
-    <span id="tilt-message" role="status"></span>
     <span class="touch-tip">Drag left or right to bank · Up to dive · Down to pull up<span class="race-only"> · Bank + Roll for a trick</span></span>
     <span class="keys"><b>Enter</b> Continue　<b>A D</b> Bank　<b>W S</b> Dive / pull up　<b>Space</b> Flare　<span class="race-only"><b>Shift</b> Burst　<b>J + A/D</b> Roll　</span><b>R</b> Retry　<b>Esc</b> Pause</span>
     <span class="pad"><b>Stick</b> Bank / pitch　<b>LT</b> Flare　<span class="race-only"><b>RT</b> Burst　<b>South + stick</b> Roll　</span><b>View</b> Retry　<b>Menu</b> Continue</span>
