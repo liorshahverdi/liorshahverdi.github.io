@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" data-static>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Flying Wingsuits · Razor Gorge</title>
+  <script type="module" crossorigin src="./assets/index-CGnm5ar1.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BUVD17Ky.css">
+</head>
+<body>
+  <canvas aria-hidden="true"></canvas>
+  <header>
+    <div class="brand"><svg width="48" height="26" viewBox="0 0 54 28" fill="currentColor" aria-hidden="true"><path d="M0 2h19l8 9 8-9h19L27 27 12 13h9l6 6L39 7h-3l-9 9L15 6h-4l5 5H9Z"/></svg> Flying Wingsuits</div>
+    <button id="tour" aria-label="Open mountain tour and world map">Tours · 0/20</button>
+    <select id="course-picker" aria-label="Choose a course">
+      <optgroup id="stages" label="Mountain tour · manual turns"></optgroup>
+      <optgroup id="world-stages" label="World tour · real roads"></optgroup>
+      <option value="needle">Practice · Needle Pass</option>
+      <option value="lab">Training · Flight Lab</option>
+      <optgroup label="Classic · original layouts">
+        <option value="classic-razor">Classic · Razor Gorge</option>
+        <option value="classic-granite">Classic · Granite Run</option>
+        <option value="classic-knife">Classic · Knife Edge</option>
+        <option value="classic-needle">Classic · Needle Pass</option>
+      </optgroup>
+      <optgroup id="previous-terrain" label="Previous terrain · open valley"></optgroup>
+      <optgroup id="previous-flight" label="Previous flight · earlier physics"></optgroup>
+      <optgroup id="easy-rings" label="Easy rings · manual turns"></optgroup>
+      <optgroup id="single-tour" label="Single fork · assisted turns"></optgroup>
+      <optgroup id="scenic-tour" label="Scenic · easier layouts · assisted turns"></optgroup>
+      <optgroup id="original-tour" label="Original tour · assisted turns"></optgroup>
+    </select>
+    <nav><button id="tilt" aria-pressed="false">Tilt</button><label><input id="motion" type="checkbox"> Steady camera</label><a href="./credits.txt" target="_blank" rel="noopener">Credits ↗</a></nav>
+  </header>
+  <dialog id="tour-map" aria-label="Tours">
+    <div class="tour-head"><div><small id="tour-count"></small><div class="tour-tabs"><button id="mountains-tab">Mountains</button><button id="world-tab">World map</button></div></div><button id="tour-close">Close ×</button></div>
+    <div id="atlas" hidden>
+      <div id="earth"></div>
+      <div id="road-detail"></div>
+      <small>Scaled road traces · Fictional terrain &amp; drops<br>© OpenStreetMap contributors · ODbL · openstreetmap.org/copyright · Natural Earth</small>
+    </div>
+    <div id="stage-grid"></div>
+    <div class="tour-tail">Bank to turn · Choose again at each fork · Detour for gold rings</div>
+  </dialog>
+  <dialog id="deck" aria-label="Flight deck">
+    <div class="deck-head"><h2>Flight deck</h2><button id="deck-close">Close ×</button></div>
+    <div class="deck-tabs"><button data-mode="race">Race</button><button data-mode="explore">Explore</button><button data-mode="extreme">Extreme</button></div>
+    <p id="mode-description"></p>
+    <div class="deck-cols">
+      <div>
+        <div id="explore-options" hidden></div>
+        <label id="launch-label">Launch<select id="launch-type"><option value="cliff">Cliff · Free run</option><option value="scramble">Rock scramble</option><option value="helicopter">Helicopter</option><option value="plane">Airplane</option><option value="balloon">Balloon</option><option value="formation">Formation</option></select></label>
+        <label>Conditions<select id="weather"><option value="clear">Clear</option><option value="thermal">Thermals</option><option value="storm">Storm</option><option value="snow">Snow</option><option value="fog">Fog</option><option value="sunset">Sunset</option><option value="night">Night</option></select></label>
+        <label><input type="checkbox" id="simulation"> Body control · Q / E / X / C</label>
+        <label><input type="checkbox" id="manual"> Manual chute · P / R3</label>
+        <small id="manual-note"></small>
+      </div>
+      <div><div id="career"></div><button id="club-open">Multiplayer &amp; daily race →</button><small>Race a friend’s ghost or join a LAN room with standard race settings.</small></div>
+    </div>
+    <div class="deck-foot"><button id="restore">Race defaults</button><button id="apply">Apply →</button></div>
+  </dialog>
+  <button id="deploy" hidden>Deploy · P</button><div id="rush" hidden></div>
+  <main>
+    <div id="instruments" hidden>
+      <div id="markers"></div>
+      <div id="dive-alert" hidden>
+        <span id="dive-angle"></span><strong id="dive-cue" role="status"></strong>
+        <div><i id="dive-load"></i></div>
+      </div>
+      <section class="course">
+        <span class="kicker" id="beat"></span><h2 id="objective"></h2>
+        <div class="track"><progress max="4500" value="0" aria-label="Course progress"></progress><svg class="race-only" viewBox="0 0 220 24" preserveAspectRatio="none" aria-hidden="true"><path id="profile"/><path id="flown" pathLength="1"/><circle id="position" r="4"/></svg></div>
+        <div id="advice"></div>
+        <div id="condition"></div>
+      </section>
+      <div id="skim-band" hidden aria-label="Height above skim lane"><b></b><i></i><span>12 m</span></div>
+      <section class="timing race-only"><span class="kicker" id="record"></span><div id="time"></div><span id="split"></span></section>
+      <svg id="line-map" viewBox="0 0 120 120" aria-label="Route from launch to finish">
+        <path id="map-course"/><path id="map-left"/><g id="map-branches" fill="none" stroke-width="2.5" stroke-linejoin="round"></g>
+        <rect id="map-end" width="7" height="7" fill="white"/>
+        <path id="map-pilot" d="M0 -8 L6 5 L0 3 L-6 5 Z"/>
+      </svg>
+      <section class="speed"><span class="kicker" id="action"></span>
+        <div><b id="speed"></b> <span id="units">km/h</span></div>
+        <span>Alt <strong id="altitude"></strong> m</span> <span id="near">Clear <strong id="clearance"></strong> m</span>
+      </section>
+      <section class="power race-only">
+        <div id="pickup-note"></div><div id="score"></div><div id="refill">Skim within 12 m to refill</div>
+        <div class="meter"><div id="fuel"></div></div>
+        <div class="charge"><span id="burst"></span><strong id="percent"></strong></div>
+      </section>
+      <div id="landing-guide" hidden>
+        <div id="land-align" class="landing-panel">
+          <span id="land-title"></span><strong id="land-direction"></strong>
+          <div class="land-scale"><i id="land-dot"></i></div>
+        </div>
+        <div id="land-brake" class="landing-panel">
+          <span>2 · Flare at 8 m</span><strong><b id="land-height"></b> m</strong>
+          <div class="land-scale"><i id="height-mark"></i></div>
+        </div>
+        <div id="land-call"><strong id="land-command" role="status"></strong><span id="land-detail"></span></div>
+      </div>
+      <div id="touch-controls" aria-label="Flight controls">
+        <button id="pause" aria-label="Pause"><svg width="16" height="18" viewBox="0 0 16 18" fill="currentColor" aria-hidden="true"><path d="M1 1h5v16H1zM10 1h5v16h-5z"/></svg></button>
+        <div id="stick" aria-label="Drag left or right to bank, up to dive, down to pull up">
+          <span>Dive</span><span>Pull up</span><i id="thumb"></i><i id="bank-mark" hidden aria-hidden="true"></i>
+        </div>
+        <div id="triggers">
+          <button class="race-only" data-hold="trick">Roll</button>
+          <button data-hold="flare">Flare</button>
+          <button class="race-only" data-hold="burst">
+            <span><svg aria-hidden="true" width="19" height="14" viewBox="0 0 19 14"><path d="M2 1l6 6-6 6m8-12 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3"/></svg><span id="burst-label">Burst</span></span>
+            <small id="burst-tip">Tap or hold</small>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="aftermath" hidden>
+      <span id="impact-event"></span>
+      <button id="resume-shot" hidden>Resume</button>
+      <button id="skip">Skip »</button>
+      <button id="fast-retry">Back to pad</button>
+    </div>
+    <div id="pad-view" hidden>
+      <button id="pad-back" aria-label="Back to course briefing">‹ Courses</button>
+      <div id="lanes" role="group" aria-label="Start lane"><span>Lane</span><button data-lane="-1" aria-label="Left lane">L</button><button data-lane="0" aria-label="Center lane">C</button><button data-lane="1" aria-label="Right lane">R</button></div>
+      <div id="air-exit" hidden><strong></strong><label>Left ↔ Right<input type="range" id="exit-bank" min="-1" max="1" step="0.01" value="0"></label><label>Dive ↔ Lift<input type="range" id="exit-pitch" min="-1" max="1" step="0.01" value="0"></label><button id="exit-now">Exit · Space</button></div>
+      <div id="pad-actions">
+        <button id="foot-left" class="boot" aria-label="Left foot"><svg viewBox="0 0 30 54" aria-hidden="true"><path d="M5 35C4 29 1 23 2 14Q3 1 15 2C26 3 29 15 26 23L21 35Z M6 39H21V47Q20 54 12 52Q6 52 6 46Z" fill="currentColor"/><path d="M6 13L14 10L22 14M6 21L14 18L22 22M8 28L14 26L20 29" fill="none" stroke="var(--sole)" stroke-width="2.5"/></svg><span>Left</span></button>
+        <div id="rhythm">
+          <strong id="step-cue" role="status"></strong>
+          <div id="pad-help"></div>
+          <div id="plant-tip">Tap low · Hold high</div>
+          <div class="pace"><i id="cadence"></i></div>
+          <button id="jump-now">Jump now</button>
+        </div>
+        <button id="foot-right" class="boot" aria-label="Right foot"><svg viewBox="0 0 30 54" aria-hidden="true"><path d="M5 35C4 29 1 23 2 14Q3 1 15 2C26 3 29 15 26 23L21 35Z M6 39H21V47Q20 54 12 52Q6 52 6 46Z" fill="currentColor"/><path d="M6 13L14 10L22 14M6 21L14 18L22 22M8 28L14 26L20 29" fill="none" stroke="var(--sole)" stroke-width="2.5"/></svg><span>Right</span></button>
+      </div>
+    </div>
+    <article>
+      <button id="deck-open">Flight deck · Modes &amp; gear</button><div id="flight-kind"></div>
+      <div class="view-row"><span class="kicker" id="eyebrow">Expert &nbsp; / &nbsp; 11 gates &nbsp; / &nbsp; 4.5 km</span>
+        <button id="view-mode" title="Change camera (V)" aria-label="Helmet camera" aria-pressed="true"><svg width="16" height="14" viewBox="0 0 22 16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="1" width="20" height="14" rx="3"/><circle cx="14" cy="8" r="4"/><path d="M4 5h3M4 8h3"/></svg><span>Helmet</span></button></div>
+      <h1 id="status" role="status">Needle <br>Pass<span>.</span></h1>
+      <p id="hint">Start straight. Bank right through the first flags, then left to the wall. Fly under the arch and pull up on exit.</p>
+      <div id="route-tip" hidden></div>
+      <button id="next-level" hidden></button>
+      <div id="results"></div>
+      <button id="start"><span>View launch</span> <kbd>Enter</kbd> <i>➜</i></button>
+      <button id="practice-landing" hidden>Practice landing</button>
+      <button id="retry">Restart</button>
+      <button id="practice-section" hidden>↶ Practice last section · Unranked</button>
+      <button id="watch" hidden>↻ Watch again</button>
+      <div class="medal-info" hidden></div>
+      <div id="pb"></div>
+    </article>
+  </main>
+  <footer>
+    <span id="tilt-message" role="status"></span>
+    <span class="touch-tip">Drag left or right to bank · Up to dive · Down to pull up<span class="race-only"> · Bank + Roll for a trick</span></span>
+    <span class="keys"><b>Enter</b> Continue　<b>A D</b> Bank　<b>W S</b> Dive / pull up　<b>Space</b> Flare　<span class="race-only"><b>Shift</b> Burst　<b>J + A/D</b> Roll　</span><b>R</b> Retry　<b>Esc</b> Pause</span>
+    <span class="pad"><b>Stick</b> Bank / pitch　<b>LT</b> Flare　<span class="race-only"><b>RT</b> Burst　<b>South + stick</b> Roll　</span><b>View</b> Retry　<b>Menu</b> Continue</span>
+  </footer>
+</body>
+</html>
