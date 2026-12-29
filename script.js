@@ -18,7 +18,6 @@
 
   // ── Shared state ──
   let animId, running = true;
-  let currentViz = 0;
   let globalAlpha = 1; // for crossfade
   let transitioning = false;
   const CYCLE_INTERVAL = 12000; // 12s per visualization
@@ -323,6 +322,7 @@
 
   // ── Visualization registry ──
   const vizzes = [lorenz, golden, sphere, torus, chrysalis];
+  let currentViz = vizzes.length - 1;
   vizzes.forEach(v => v.init());
 
   // ── Crossfade transition ──
