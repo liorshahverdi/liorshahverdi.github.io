@@ -511,6 +511,7 @@ button {
 .demo-actions span { margin-left: auto; font-size: 0.75rem; }
 .demo-panel details { border-top: 1px solid #30363d; margin-top: 1.2rem; padding-top: 0.85rem; }
 .demo-panel summary { cursor: pointer; color: #a8cbeb; }
+.redaction figcaption a { color: #a8cbeb; text-decoration: underline; text-underline-offset: 3px; }
 .compare { position: relative; margin: 0.8rem 0; --split: 50%; }
 .compare img { width: 100%; border-radius: 4px; }
 .compare img + img { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--split)) 0 0); }

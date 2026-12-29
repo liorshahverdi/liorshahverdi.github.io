@@ -78,13 +78,13 @@
         <div class="project__inner">
           <div class="project__carousel-wrap">
             <figure class="demo-panel redaction">
-              <div class="demo-label"><span>OCR review</span><span>After cleanup</span></div>
+              <div class="demo-label"><span>Original</span><span>Redacted</span></div>
               <div class="compare">
-                <img src="assets/screenshots/rdctr/redacted.png" width="855" height="412" alt="After manual cleanup, black boxes cover the identifiers and barcode.">
-                <img src="assets/screenshots/rdctr/review.png" alt="OCR selections on a synthetic form miss the medical record number and phone number.">
-                <input type="range" value="50" aria-label="Percentage of the OCR review visible" aria-describedby="review-note">
+                <img src="assets/screenshots/rdctr/identifiers.png" width="1200" height="820" alt="The name, birth date, medical record number, phone number, visit date, lab ID and barcode are masked. All labels, visit notes and lab results remain visible.">
+                <img src="assets/screenshots/rdctr/intake.png" alt="Synthetic intake form with patient details, visit notes, a hemoglobin result and specimen information.">
+                <input type="range" value="50" aria-label="Percentage of the original form visible" aria-describedby="review-note">
               </div>
-              <figcaption id="review-note">Drag to compare. On this synthetic form, the reviewer caught a phone number the detector missed.</figcaption>
+              <figcaption id="review-note">Drag to compare. On this synthetic form, seven identifiers are masked while the visit notes and lab results stay readable. <a href="assets/screenshots/rdctr/identifiers.png" target="_blank" rel="noopener">View redacted form ↗</a></figcaption>
             </figure>
           </div>
           <div class="project__info">
@@ -98,7 +98,7 @@
               <span class="tag">Render</span>
             </div>
             <details class="engineering"><summary>Engineering notes</summary>
-              <p>OCR can miss a field even when it reads the next line correctly. The reviewer can add a box directly on the image, so correcting a miss does not depend on extracting the text again.</p>
+              <p>A mask that spans a whole row can erase a useful result alongside an identifier. This example uses rdctr’s redaction engine with seven manually specified boxes. Each covers a value or barcode, leaving the surrounding text intact.</p>
             </details>
             <div class="project__links">
               <a href="https://rdctr.onrender.com" target="_blank" rel="noopener" class="project__link">
