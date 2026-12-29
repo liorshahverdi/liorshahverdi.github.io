@@ -9,6 +9,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 72px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -164,6 +165,7 @@ button {
   font-family: 'JetBrains Mono', monospace;
   font-size: clamp(0.85rem, 1.5vw, 1.1rem);
   color: #a7b8d8;
+  text-wrap: balance;
   margin-top: 1.25rem;
   text-shadow: 0 1px 20px rgba(0, 0, 0, 0.9);
   opacity: 0;
@@ -245,7 +247,48 @@ button {
 
 /* ========== PROJECTS ========== */
 .projects {
-  padding: 4rem 0 8rem;
+  padding: 2rem 0 5rem;
+}
+
+.work-index, .chapter > header {
+  width: min(92%, 1280px);
+  margin-inline: auto;
+}
+
+.chapter-meta {
+  display: flex;
+  justify-content: space-between;
+  color: #8baac8;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+
+.work-index > a {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: clamp(0.75rem, 3vw, 3rem);
+  padding: 1.25rem 0;
+  border-top: 1px solid #303030;
+  font-size: clamp(1.15rem, 2.5vw, 2rem);
+  line-height: 1.25;
+}
+
+.work-index > a:last-child { border-bottom: 1px solid #303030; }
+.work-index .font-mono:not(.chapter-meta) { color: #999; font-size: 0.8rem; }
+.work-index a:hover, .chapter-meta a:hover { color: #a7c7e8; }
+
+.chapter { margin-top: clamp(5rem, 10vw, 10rem); }
+.chapter > header { border-bottom: 1px solid #303030; padding: 1rem 0 2rem; }
+.chapter h2 {
+  font-size: clamp(2rem, 4.5vw, 4rem);
+  line-height: 1.12;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
 }
 
 .project {
@@ -269,7 +312,7 @@ button {
   gap: clamp(2rem, 4vw, 4rem);
 }
 
-.project:nth-child(even) .project__inner {
+.project:nth-of-type(even) .project__inner {
   flex-direction: row-reverse;
 }
 
@@ -282,16 +325,6 @@ button {
   flex: 1;
   min-width: 0;
   padding-top: 1rem;
-}
-
-.project__number {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: clamp(3rem, 5vw, 5rem);
-  font-weight: 700;
-  color: #1a1a1a;
-  line-height: 1;
-  margin-bottom: 0.5rem;
-  user-select: none;
 }
 
 .project__name {
@@ -319,12 +352,13 @@ button {
 .tag {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.7rem;
-  padding: 0.3rem 0.7rem;
-  border-radius: 999px;
-  background: rgba(59, 130, 246, 0.08);
-  color: #6ba1f7;
-  border: 1px solid rgba(59, 130, 246, 0.15);
-  white-space: nowrap;
+  color: #9bb6d1;
+}
+
+.tag:not(:last-child)::after {
+  content: '/';
+  margin-left: 0.5rem;
+  color: #666;
 }
 
 .project__links {
@@ -349,12 +383,6 @@ button {
 .project__link svg {
   width: 16px;
   height: 16px;
-}
-
-.project--featured {
-  background:
-    radial-gradient(circle at 70% 20%, rgba(59, 130, 246, 0.12), transparent 26rem),
-    #0a0a0a;
 }
 
 .project-visual {
@@ -416,14 +444,6 @@ button {
 }
 
 /* ========== CAROUSEL ========== */
-.project__eyebrow {
-  color: #93baff;
-  font-size: 0.75rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  margin-bottom: 0.75rem;
-}
-
 .project__reel {
   display: block;
   width: 100%;
@@ -613,7 +633,7 @@ button {
   }
 
   .project__inner,
-  .project:nth-child(even) .project__inner {
+  .project:nth-of-type(even) .project__inner {
     flex-direction: column;
   }
 
@@ -624,10 +644,6 @@ button {
 
   .project__info {
     padding-top: 0;
-  }
-
-  .project__number {
-    font-size: 2.5rem;
   }
 
   .footer {

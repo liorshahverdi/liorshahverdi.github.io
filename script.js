@@ -401,11 +401,12 @@ document.querySelectorAll('.carousel').forEach(carousel => {
   const nextBtn = carousel.querySelector('.carousel__btn--next');
   let current = 0;
   const total = slides.length;
+  let inView = false;
 
   function syncVideoPlayback() {
     slides.forEach((slide, idx) => {
       slide.querySelectorAll('video').forEach(video => {
-        if (idx === current) {
+        if (inView && idx === current) {
           video.play().catch(() => {
             // Autoplay can be blocked in some browsers; the poster remains visible.
           });
@@ -423,7 +424,12 @@ document.querySelectorAll('.carousel').forEach(carousel => {
     syncVideoPlayback();
   }
 
-  syncVideoPlayback();
+  if (carousel.querySelector('video')) {
+    new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting;
+      syncVideoPlayback();
+    }).observe(carousel);
+  }
 
   prevBtn?.addEventListener('click', () => goTo(current - 1));
   nextBtn?.addEventListener('click', () => goTo(current + 1));
@@ -458,10 +464,14 @@ const observer = new IntersectionObserver(
   { threshold: 0.1 }
 );
 
-document.querySelectorAll('.project').forEach((el, i) => {
-  el.style.transitionDelay = `${i * 0.05}s`;
-  observer.observe(el);
-});
+document.querySelectorAll('.project').forEach(el => observer.observe(el));
+
+const reel = document.querySelector('.project__reel');
+if (reel) {
+  new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) reel.pause();
+  }).observe(reel);
+}
 
 // ========== NAV HIDE/SHOW ON SCROLL ==========
 const nav = document.querySelector('.nav');

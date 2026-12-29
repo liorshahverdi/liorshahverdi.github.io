@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lior Shahverdi — Software Engineer</title>
-  <meta name="description" content="Portfolio of Lior Shahverdi — reliable AI systems for clinical workflows, evaluation, and developer memory.">
+  <meta name="description" content="Portfolio of Lior Shahverdi — systems engineering, applied intelligence, and real-time computing.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -31,7 +31,7 @@
   <section class="hero">
     <canvas class="hero__canvas" id="heroCanvas"></canvas>
     <h1 class="hero__name font-serif">Lior Shahverdi</h1>
-    <p class="hero__tagline font-mono">Reliable AI systems for clinical workflows, evaluation, and developer memory.</p>
+    <p class="hero__tagline font-mono">Systems engineering. Applied intelligence. Real-time computing.</p>
     <div class="hero__actions">
       <a class="hero__button hero__button--primary" href="assets/resume/Lior_Shahverdi_Resume.pdf" target="_blank" rel="noopener">Download Resume</a>
     </div>
@@ -43,431 +43,460 @@
   </section>
 
   <!-- Projects -->
-  <section id="projects" class="projects">
+  <main id="projects" class="projects">
+    <nav class="work-index" aria-label="Project chapters">
+      <div class="chapter-meta font-mono"><span>Selected work</span><span>11 projects</span></div>
+      <a href="#applied-ai">
+        <span class="font-mono">01</span>
+        <span class="font-serif">Applied AI &amp; Knowledge Systems</span>
+        <span class="font-mono">03 <span aria-hidden="true">↘</span></span>
+      </a>
+      <a href="#local-first">
+        <span class="font-mono">02</span>
+        <span class="font-serif">Local-First Software &amp; Infrastructure</span>
+        <span class="font-mono">02 <span aria-hidden="true">↘</span></span>
+      </a>
+      <a href="#audio">
+        <span class="font-mono">03</span>
+        <span class="font-serif">Audio &amp; Signal Processing</span>
+        <span class="font-mono">03 <span aria-hidden="true">↘</span></span>
+      </a>
+      <a href="#simulation">
+        <span class="font-mono">04</span>
+        <span class="font-serif">Simulation &amp; Interactive Systems</span>
+        <span class="font-mono">03 <span aria-hidden="true">↘</span></span>
+      </a>
+    </nav>
 
-    <!-- 00 — rdctr -->
-    <article class="project">
-      <div class="project__inner">
-        <div class="project__carousel-wrap">
-          <div class="carousel" aria-label="rdctr screenshots">
-            <div class="carousel__track">
-              <div class="carousel__slide"><img src="assets/screenshots/rdctr/1.png" alt="rdctr upload screen with detection sensitivity controls" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/rdctr/2.png" alt="rdctr review table showing detected PHI and PII regions over a synthetic intake image" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/rdctr/3.png" alt="rdctr redacted output with download and manual redaction controls" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/rdctr/4.png" alt="Synthetic intake image after rdctr manual redaction cleanup" loading="eager"></div>
-            </div>
-            <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-            <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-            <div class="carousel__dots">
-              <button class="carousel__dot carousel__dot--active" aria-label="Upload screen"></button>
-              <button class="carousel__dot" aria-label="Detection review"></button>
-              <button class="carousel__dot" aria-label="Redacted output"></button>
-              <button class="carousel__dot" aria-label="Synthetic PHI redaction example"></button>
-            </div>
-          </div>
-        </div>
-        <div class="project__info">
-          <div class="project__number font-mono">00</div>
-          <h2 class="project__name font-serif">rdctr</h2>
-          <p class="project__desc">A browser-based redaction utility for images containing sensitive text. rdctr runs OCR, classifies likely PHI/PII such as names, dates of birth, emails, and MRNs, overlays every detected bounding box for human review, and produces a redacted image only after the user approves the selections. It also supports aggressive OCR preprocessing and manual drag-to-redact boxes for missed regions.</p>
-          <div class="project__tags">
-            <span class="tag">OCR</span>
-            <span class="tag">PHI/PII Detection</span>
-            <span class="tag">Human Review</span>
-            <span class="tag">Image Redaction</span>
-            <span class="tag">Render</span>
-          </div>
-          <div class="project__links">
-            <a href="https://rdctr.onrender.com" target="_blank" rel="noopener" class="project__link">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              Live Demo
-            </a>
-          </div>
-        </div>
-      </div>
-    </article>
+    <section id="applied-ai" class="chapter" aria-labelledby="applied-ai-title">
+      <header>
+        <div class="chapter-meta font-mono"><span>Chapter 01 / 04</span><a href="#projects">Index ↑</a></div>
+        <h2 class="font-serif" id="applied-ai-title">Applied AI &amp; Knowledge Systems</h2>
+      </header>
 
-    <!-- 01 — DevMemoryIndex -->
-    <article class="project project--featured">
-      <div class="project__inner">
-        <div class="project__carousel-wrap">
-          <div class="carousel" aria-label="DevMemoryIndex screenshots">
-            <div class="carousel__track">
-              <div class="carousel__slide"><img src="assets/screenshots/devmemoryindex/1.png" alt="DevMemoryIndex hybrid search results across MCP docs, source files, and commits" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/devmemoryindex/2.png" alt="DevMemoryIndex AI-ready context builder output for agent prompts" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/devmemoryindex/3.png" alt="DevMemoryIndex memory store health dashboard with type breakdown and maintenance signals" loading="lazy"></div>
-            </div>
-            <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-            <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-            <div class="carousel__dots">
-              <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
-              <button class="carousel__dot" aria-label="Slide 2"></button>
-              <button class="carousel__dot" aria-label="Slide 3"></button>
-            </div>
-          </div>
-        </div>
-        <div class="project__info">
-          <div class="project__number font-mono">01</div>
-          <h2 class="project__name font-serif">DevMemoryIndex</h2>
-          <p class="project__desc">A local-first developer memory platform that indexes git history, diffs, terminal commands, source files, markdown notes, browser metadata, meetings, and agent sessions into LanceDB, then serves high-signal recall through hybrid semantic/keyword search, AI-ready context packing, a Typer/Rich CLI, FastAPI REST endpoints, native daemon scheduling, memory-graph relationships, and a 19-tool MCP server for Hermes and other coding agents.</p>
-          <div class="project__tags">
-            <span class="tag">Python 3.12</span>
-            <span class="tag">LanceDB</span>
-            <span class="tag">MCP Server</span>
-            <span class="tag">FastAPI</span>
-            <span class="tag">Typer/Rich</span>
-            <span class="tag">Systemd/Launchd</span>
-          </div>
-          <div class="project__links">
-            <a href="https://github.com/liorshahverdi/devmemoryindex" target="_blank" rel="noopener" class="project__link">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub
-            </a>
-            <a href="assets/resume/Lior_Shahverdi_Resume.pdf" target="_blank" rel="noopener" class="project__link">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-              Resume Context
-            </a>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- 02 — Browser Jockey -->
-    <article class="project">
-      <div class="project__inner">
-        <div class="project__carousel-wrap">
-          <div class="carousel" aria-label="Browser Jockey screenshots and launch video">
-            <div class="carousel__track">
-              <div class="carousel__slide">
-                <video class="carousel__video" src="assets/screenshots/browser-jockey/launch.mp4" poster="assets/screenshots/browser-jockey/launch-poster.jpg" muted loop playsinline preload="metadata" aria-label="Browser Jockey feature launch video"></video>
+      <article class="project">
+        <div class="project__inner">
+          <div class="project__carousel-wrap">
+            <div class="carousel" aria-label="rdctr screenshots">
+              <div class="carousel__track">
+                <div class="carousel__slide"><img src="assets/screenshots/rdctr/1.png" alt="rdctr upload screen with detection sensitivity controls" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/rdctr/2.png" alt="rdctr review table showing detected PHI and PII regions over a synthetic intake image" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/rdctr/3.png" alt="rdctr redacted output with download and manual redaction controls" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/rdctr/4.png" alt="Synthetic intake image after rdctr manual redaction cleanup" loading="eager"></div>
               </div>
-              <div class="carousel__slide"><img src="assets/screenshots/browser-jockey/1.png" alt="Browser Jockey DJ interface" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/browser-jockey/2.png" alt="Browser Jockey track controls" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/browser-jockey/3.png" alt="Browser Jockey mixer section" loading="lazy"></div>
-            </div>
-            <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-            <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-            <div class="carousel__dots">
-              <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
-              <button class="carousel__dot" aria-label="Slide 2"></button>
-              <button class="carousel__dot" aria-label="Slide 3"></button>
-              <button class="carousel__dot" aria-label="Slide 4"></button>
-            </div>
-          </div>
-        </div>
-        <div class="project__info">
-          <div class="project__number font-mono">02</div>
-          <h2 class="project__name font-serif">Browser Jockey</h2>
-          <p class="project__desc">A dual-track DJ mixing web app with multi-track sequencer, BPM detection, beat snap, hot cues, 3D audio visualization, microphone vocoder/auto-tune, and a live Strudel pattern deck for coding beats in the browser.</p>
-          <div class="project__tags">
-            <span class="tag">JavaScript</span>
-            <span class="tag">Web Audio API</span>
-            <span class="tag">Three.js</span>
-            <span class="tag">Strudel</span>
-          </div>
-          <div class="project__links">
-            <a href="https://github.com/liorshahverdi/browser_jockey" target="_blank" rel="noopener" class="project__link">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub
-            </a>
-            <a href="https://liorshahverdi.github.io/browser_jockey/" target="_blank" rel="noopener" class="project__link">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              Live Demo
-            </a>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- 03 — Luckaro -->
-    <article class="project">
-      <div class="project__inner">
-        <div class="project__carousel-wrap">
-          <div class="carousel" aria-label="Luckaro screenshots and launch video">
-            <div class="carousel__track">
-              <div class="carousel__slide">
-                <video class="carousel__video" src="assets/screenshots/luckaro/launch.mp4" poster="assets/screenshots/luckaro/launch-poster.jpg" muted loop playsinline preload="metadata" aria-label="Luckaro product launch video"></video>
-              </div>
-              <div class="carousel__slide"><img src="assets/screenshots/luckaro/1.png" alt="Luckaro gameplay" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/luckaro/2.png" alt="Luckaro card selection" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/luckaro/3.png" alt="Luckaro destruction" loading="lazy"></div>
-            </div>
-            <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-            <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-            <div class="carousel__dots">
-              <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
-              <button class="carousel__dot" aria-label="Slide 2"></button>
-              <button class="carousel__dot" aria-label="Slide 3"></button>
-              <button class="carousel__dot" aria-label="Slide 4"></button>
-            </div>
-          </div>
-        </div>
-        <div class="project__info">
-          <div class="project__number font-mono">03</div>
-          <h2 class="project__name font-serif">Luckaro</h2>
-          <p class="project__desc">A physics-based destruction game blending Angry Birds with Balatro mechanics. Flick playing cards at structures to destroy blocks using a power × luck system, with wave progression, charms, consumables, and a shop.</p>
-          <div class="project__tags">
-            <span class="tag">Three.js</span>
-            <span class="tag">Cannon-es</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">Web Audio</span>
-          </div>
-          <div class="project__links">
-            <a href="https://luckaro.onrender.com/" target="_blank" rel="noopener" class="project__link">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              Live Demo
-            </a>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- 04 — voice-news -->
-    <article class="project">
-      <div class="project__inner">
-        <div class="project__carousel-wrap">
-          <div class="carousel" aria-label="voice-news screenshots">
-            <div class="carousel__track">
-              <div class="carousel__slide"><img src="assets/screenshots/voice-news/1.png" alt="voice-news homepage" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/voice-news/2.png" alt="voice-news dashboard" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/voice-news/3.png" alt="voice-news trends" loading="lazy"></div>
-            </div>
-            <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-            <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-            <div class="carousel__dots">
-              <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
-              <button class="carousel__dot" aria-label="Slide 2"></button>
-              <button class="carousel__dot" aria-label="Slide 3"></button>
-            </div>
-          </div>
-        </div>
-        <div class="project__info">
-          <div class="project__number font-mono">04</div>
-          <h2 class="project__name font-serif">voice-news</h2>
-          <p class="project__desc">A privacy-first spoken news briefing that pulls headlines from RSS, Hacker News, and Reddit, deduplicates stories, writes a podcast-style script with a local LLM, and reads it aloud using on-device TTS — no cloud APIs required.</p>
-          <div class="project__tags">
-            <span class="tag">Python</span>
-            <span class="tag">Ollama</span>
-            <span class="tag">Kokoro TTS</span>
-            <span class="tag">RSS</span>
-          </div>
-          <div class="project__links">
-            <a href="https://github.com/liorshahverdi/voice-news" target="_blank" rel="noopener" class="project__link">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub
-            </a>
-            <a href="https://liorshahverdi.github.io/voice-news/" target="_blank" rel="noopener" class="project__link">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              Live Demo
-            </a>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- 05 — File Push -->
-    <article class="project">
-      <div class="project__inner">
-        <div class="project__carousel-wrap">
-          <div class="carousel" aria-label="File Push product video">
-            <div class="carousel__track">
-              <div class="carousel__slide">
-                <video class="carousel__video" src="assets/screenshots/file-push/launch.mp4" poster="assets/screenshots/file-push/launch-poster.jpg" muted loop playsinline preload="metadata" aria-label="File Push animated product walkthrough video"></video>
+              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
+              <div class="carousel__dots">
+                <button class="carousel__dot carousel__dot--active" aria-label="Upload screen"></button>
+                <button class="carousel__dot" aria-label="Detection review"></button>
+                <button class="carousel__dot" aria-label="Redacted output"></button>
+                <button class="carousel__dot" aria-label="Synthetic PHI redaction example"></button>
               </div>
             </div>
           </div>
-        </div>
-        <div class="project__info">
-          <div class="project__number font-mono">05</div>
-          <h2 class="project__name font-serif">File Push</h2>
-          <p class="project__desc">Wireless file transfer over WiFi with zero friction. Serve a folder, scan a QR code, download files on your phone. Multi-folder support, PIN auth, uploads, ZIP archives — all traffic stays on your LAN.</p>
-          <div class="project__tags">
-            <span class="tag">Python</span>
-            <span class="tag">aiohttp</span>
-            <span class="tag">Typer</span>
-            <span class="tag">QR Code</span>
+          <div class="project__info">
+            <h3 class="project__name font-serif">rdctr</h3>
+            <p class="project__desc">Clinical identifiers are easy to miss in a screenshot. rdctr uses OCR to flag likely names, dates and medical record numbers, then lets a reviewer correct the selection before generating the redacted image.</p>
+            <div class="project__tags">
+              <span class="tag">OCR</span>
+              <span class="tag">PHI/PII Detection</span>
+              <span class="tag">Human Review</span>
+              <span class="tag">Image Redaction</span>
+              <span class="tag">Render</span>
+            </div>
+            <div class="project__links">
+              <a href="https://rdctr.onrender.com" target="_blank" rel="noopener" class="project__link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
           </div>
         </div>
-      </div>
-    </article>
+      </article>
 
-    <!-- 06 — Markdown Notes -->
-    <article class="project">
-      <div class="project__inner">
-        <div class="project__carousel-wrap">
-          <div class="carousel" aria-label="Markdown Notes product video">
-            <div class="carousel__track">
-              <div class="carousel__slide">
-                <video class="carousel__video" src="assets/screenshots/markdown-notes/launch.mp4" poster="assets/screenshots/markdown-notes/launch-poster.jpg" muted loop playsinline preload="metadata" aria-label="Markdown Notes product walkthrough video"></video>
+      <article class="project">
+        <div class="project__inner">
+          <div class="project__carousel-wrap">
+            <div class="carousel" aria-label="DevMemoryIndex screenshots">
+              <div class="carousel__track">
+                <div class="carousel__slide"><img src="assets/screenshots/devmemoryindex/1.png" alt="DevMemoryIndex hybrid search results across MCP docs, source files, and commits" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/devmemoryindex/2.png" alt="DevMemoryIndex AI-ready context builder output for agent prompts" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/devmemoryindex/3.png" alt="DevMemoryIndex memory store health dashboard with type breakdown and maintenance signals" loading="lazy"></div>
+              </div>
+              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
+              <div class="carousel__dots">
+                <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
+                <button class="carousel__dot" aria-label="Slide 2"></button>
+                <button class="carousel__dot" aria-label="Slide 3"></button>
               </div>
             </div>
           </div>
-        </div>
-        <div class="project__info">
-          <div class="project__number font-mono">06</div>
-          <h2 class="project__name font-serif">Markdown Notes</h2>
-          <p class="project__desc">A local-first markdown wiki and note-taking app with foldered vault browsing, Mermaid-aware editing, source ingestion, wiki maintenance, RAG-powered chat via local LLMs, voice dictation, and semantic search.</p>
-          <div class="project__tags">
-            <span class="tag">SvelteKit</span>
-            <span class="tag">TypeScript</span>
-            <span class="tag">Mermaid</span>
-            <span class="tag">Ollama</span>
+          <div class="project__info">
+            <h3 class="project__name font-serif">DevMemoryIndex</h3>
+            <p class="project__desc">Why did a piece of code change? DevMemoryIndex connects Git history with terminal commands, notes and agent sessions in a local LanceDB index. Developers and coding agents can search by exact identifier or by meaning.</p>
+            <div class="project__tags">
+              <span class="tag">Python 3.12</span>
+              <span class="tag">LanceDB</span>
+              <span class="tag">MCP Server</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Typer/Rich</span>
+              <span class="tag">Systemd/Launchd</span>
+            </div>
+            <div class="project__links">
+              <a href="https://github.com/liorshahverdi/devmemoryindex" target="_blank" rel="noopener" class="project__link">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="assets/resume/Lior_Shahverdi_Resume.pdf" target="_blank" rel="noopener" class="project__link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                Resume Context
+              </a>
+            </div>
           </div>
         </div>
-      </div>
-    </article>
+      </article>
 
-    <!-- 07 — PDF Audio -->
-    <article class="project">
-      <div class="project__inner">
-        <div class="project__carousel-wrap">
-          <div class="carousel" aria-label="PDF Audio screenshots">
-            <div class="carousel__track">
-              <div class="carousel__slide"><img src="assets/screenshots/pdf-audio/1.png" alt="PDF Audio CLI help and voices" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/pdf-audio/2.png" alt="PDF Audio conversion in progress" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/pdf-audio/3.png" alt="PDF Audio conversion complete" loading="lazy"></div>
-            </div>
-            <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-            <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-            <div class="carousel__dots">
-              <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
-              <button class="carousel__dot" aria-label="Slide 2"></button>
-              <button class="carousel__dot" aria-label="Slide 3"></button>
-            </div>
-          </div>
-        </div>
-        <div class="project__info">
-          <div class="project__number font-mono">07</div>
-          <h2 class="project__name font-serif">PDF Audio</h2>
-          <p class="project__desc">Convert PDF research papers into lecture-style audio entirely offline. Extracts text via PyMuPDF4LLM, cleans and chunks content, then synthesizes natural speech using Kokoro TTS — no API keys required.</p>
-          <div class="project__tags">
-            <span class="tag">Python</span>
-            <span class="tag">PyMuPDF</span>
-            <span class="tag">Kokoro TTS</span>
-            <span class="tag">ffmpeg</span>
-          </div>
-          <div class="project__links">
-            <a href="https://github.com/liorshahverdi/pdf-audio" target="_blank" rel="noopener" class="project__link">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub
-            </a>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- 08 — PhysIQ -->
-    <article class="project">
-      <div class="project__inner">
-        <div class="project__carousel-wrap">
-          <div class="carousel" aria-label="PhysIQ screenshots">
-            <div class="carousel__track">
-              <div class="carousel__slide"><img src="assets/screenshots/physiq/1.png" alt="PhysIQ dashboard" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/physiq/2.png" alt="PhysIQ meals tracking" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/physiq/3.png" alt="PhysIQ activities view" loading="lazy"></div>
-            </div>
-            <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-            <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-            <div class="carousel__dots">
-              <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
-              <button class="carousel__dot" aria-label="Slide 2"></button>
-              <button class="carousel__dot" aria-label="Slide 3"></button>
-            </div>
-          </div>
-        </div>
-        <div class="project__info">
-          <div class="project__number font-mono">08</div>
-          <h2 class="project__name font-serif">PhysIQ</h2>
-          <p class="project__desc">Private, offline-first fitness coaching with a Rust TUI desktop app and native Kotlin Android app. Voice-input meal and exercise tracking, local LLM recommendations, GPS activity tracking, and LAN-based device sync.</p>
-          <div class="project__tags">
-            <span class="tag">Rust</span>
-            <span class="tag">Ratatui</span>
-            <span class="tag">Kotlin</span>
-            <span class="tag">Jetpack Compose</span>
-            <span class="tag">Ollama</span>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- 09 — Trivia Jam -->
-    <article class="project">
-      <div class="project__inner">
-        <div class="project__carousel-wrap">
-          <div class="carousel" aria-label="Trivia Jam screenshots and launch video">
-            <div class="carousel__track">
-              <div class="carousel__slide">
-                <video class="carousel__video" src="assets/screenshots/trivia-jam/launch.mp4" poster="assets/screenshots/trivia-jam/launch-poster.jpg" muted loop playsinline preload="metadata" aria-label="Trivia Jam product launch video"></video>
+      <article class="project">
+        <div class="project__inner">
+          <div class="project__carousel-wrap">
+            <div class="carousel" aria-label="Markdown Notes product video">
+              <div class="carousel__track">
+                <div class="carousel__slide">
+                  <video class="carousel__video" src="assets/screenshots/markdown-notes/launch.mp4" poster="assets/screenshots/markdown-notes/launch-poster.jpg" muted loop playsinline preload="metadata" aria-label="Markdown Notes product walkthrough video"></video>
+                </div>
               </div>
-              <div class="carousel__slide"><img src="assets/screenshots/trivia-jam/1.png" alt="Trivia Jam host lobby with game mode and category selection" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/trivia-jam/2.png" alt="Trivia Jam player answer screen" loading="lazy"></div>
-              <div class="carousel__slide"><img src="assets/screenshots/trivia-jam/3.png" alt="Trivia Jam host results screen with team scoring" loading="lazy"></div>
-            </div>
-            <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-            <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-            <div class="carousel__dots">
-              <button class="carousel__dot carousel__dot--active" aria-label="Launch video"></button>
-              <button class="carousel__dot" aria-label="Slide 2"></button>
-              <button class="carousel__dot" aria-label="Slide 3"></button>
-              <button class="carousel__dot" aria-label="Slide 4"></button>
             </div>
           </div>
-        </div>
-        <div class="project__info">
-          <div class="project__number font-mono">09</div>
-          <h2 class="project__name font-serif">Trivia Jam</h2>
-          <p class="project__desc">A real-time multiplayer trivia game with host/player roles over WebSockets. Category-based questions, game modes, leaderboards, and automatic question crawling from online sources every 6 hours.</p>
-          <div class="project__tags">
-            <span class="tag">React</span>
-            <span class="tag">TypeScript</span>
-            <span class="tag">Socket.io</span>
-            <span class="tag">Express</span>
-            <span class="tag">PostgreSQL</span>
-          </div>
-          <div class="project__links">
-            <a href="https://github.com/liorshahverdi/trivia-jam" target="_blank" rel="noopener" class="project__link">
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-              GitHub
-            </a>
-            <a href="https://liorshahverdi.github.io/trivia-jam/" target="_blank" rel="noopener" class="project__link">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              Live Demo
-            </a>
+          <div class="project__info">
+            <h3 class="project__name font-serif">Markdown Notes</h3>
+            <p class="project__desc">A personal wiki that keeps Markdown files as the source of truth. Semantic search retrieves passages from the vault so a local language model can answer questions about the notes.</p>
+            <div class="project__tags">
+              <span class="tag">SvelteKit</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Mermaid</span>
+              <span class="tag">Ollama</span>
+            </div>
           </div>
         </div>
-      </div>
-    </article>
+      </article>
+    </section>
 
-    <article id="flying-wingsuits" class="project" aria-labelledby="wingsuits-title">
-      <div class="project__inner">
-        <div class="project__carousel-wrap">
-          <video class="project__reel" width="960" height="540" controls muted playsinline preload="none"
-            src="assets/screenshots/flying-wingsuits/mountain-tour.mp4"
-            poster="assets/screenshots/flying-wingsuits/poster.jpg"
-            aria-label="Flying Wingsuits gameplay across all ten Mountain Tour courses, in chase and helmet views">
-            <a href="assets/screenshots/flying-wingsuits/mountain-tour.mp4">Watch the Mountain Tour gameplay reel</a>
-          </video>
-        </div>
-        <div class="project__info">
-          <div class="project__eyebrow font-mono">Featured game</div>
-          <h2 id="wingsuits-title" class="project__name font-serif">Flying Wingsuits</h2>
-          <p class="project__desc">A browser racing game where every dive trades altitude for speed. Thread the gates through redwood forests and ice canyons, take a detour for extra boost, or stick to the fastest line. Land safely to save your run, then race your ghost across 20 courses in the Mountain and World Tours.</p>
-          <div class="project__tags">
-            <span class="tag">TypeScript</span>
-            <span class="tag">WebGL 2</span>
-            <span class="tag">Flight physics</span>
-          </div>
-          <div class="project__links">
-            <a href="/flying_wingsuits/" target="_blank" rel="noopener" class="project__link">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              Play Flying Wingsuits
-            </a>
-          </div>
-        </div>
-      </div>
-    </article>
+    <section id="local-first" class="chapter" aria-labelledby="local-first-title">
+      <header>
+        <div class="chapter-meta font-mono"><span>Chapter 02 / 04</span><a href="#projects">Index ↑</a></div>
+        <h2 class="font-serif" id="local-first-title">Local-First Software &amp; Infrastructure</h2>
+      </header>
 
-  </section>
+      <article class="project">
+        <div class="project__inner">
+          <div class="project__carousel-wrap">
+            <div class="carousel" aria-label="File Push product video">
+              <div class="carousel__track">
+                <div class="carousel__slide">
+                  <video class="carousel__video" src="assets/screenshots/file-push/launch.mp4" poster="assets/screenshots/file-push/launch-poster.jpg" muted loop playsinline preload="metadata" aria-label="File Push animated product walkthrough video"></video>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project__info">
+            <h3 class="project__name font-serif">File Push</h3>
+            <p class="project__desc">A local web server turns a folder into a transfer endpoint. Scan a QR code to upload files or download an archive from another device on the same network, without a cloud intermediary.</p>
+            <div class="project__tags">
+              <span class="tag">Python</span>
+              <span class="tag">aiohttp</span>
+              <span class="tag">Typer</span>
+              <span class="tag">QR Code</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project__inner">
+          <div class="project__carousel-wrap">
+            <div class="carousel" aria-label="PhysIQ screenshots">
+              <div class="carousel__track">
+                <div class="carousel__slide"><img src="assets/screenshots/physiq/1.png" alt="PhysIQ dashboard" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/physiq/2.png" alt="PhysIQ meals tracking" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/physiq/3.png" alt="PhysIQ activities view" loading="lazy"></div>
+              </div>
+              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
+              <div class="carousel__dots">
+                <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
+                <button class="carousel__dot" aria-label="Slide 2"></button>
+                <button class="carousel__dot" aria-label="Slide 3"></button>
+              </div>
+            </div>
+          </div>
+          <div class="project__info">
+            <h3 class="project__name font-serif">PhysIQ</h3>
+            <p class="project__desc">A Rust terminal app and a native Android client track meals and exercise offline. Devices sync over the local network, and a local model generates coaching recommendations.</p>
+            <div class="project__tags">
+              <span class="tag">Rust</span>
+              <span class="tag">Ratatui</span>
+              <span class="tag">Kotlin</span>
+              <span class="tag">Jetpack Compose</span>
+              <span class="tag">Ollama</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="audio" class="chapter" aria-labelledby="audio-title">
+      <header>
+        <div class="chapter-meta font-mono"><span>Chapter 03 / 04</span><a href="#projects">Index ↑</a></div>
+        <h2 class="font-serif" id="audio-title">Audio &amp; Signal Processing</h2>
+      </header>
+
+      <article class="project">
+        <div class="project__inner">
+          <div class="project__carousel-wrap">
+            <div class="carousel" aria-label="Browser Jockey screenshots and launch video">
+              <div class="carousel__track">
+                <div class="carousel__slide">
+                  <video class="carousel__video" src="assets/screenshots/browser-jockey/launch.mp4" poster="assets/screenshots/browser-jockey/launch-poster.jpg" muted loop playsinline preload="metadata" aria-label="Browser Jockey feature launch video"></video>
+                </div>
+                <div class="carousel__slide"><img src="assets/screenshots/browser-jockey/1.png" alt="Browser Jockey DJ interface" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/browser-jockey/2.png" alt="Browser Jockey track controls" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/browser-jockey/3.png" alt="Browser Jockey mixer section" loading="lazy"></div>
+              </div>
+              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
+              <div class="carousel__dots">
+                <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
+                <button class="carousel__dot" aria-label="Slide 2"></button>
+                <button class="carousel__dot" aria-label="Slide 3"></button>
+                <button class="carousel__dot" aria-label="Slide 4"></button>
+              </div>
+            </div>
+          </div>
+          <div class="project__info">
+            <h3 class="project__name font-serif">Browser Jockey</h3>
+            <p class="project__desc">A two-deck mixer built on the Web Audio API. Tempo detection and beat snapping help align tracks, while a live coding deck lets performers sequence new patterns alongside recorded audio.</p>
+            <div class="project__tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">Web Audio API</span>
+              <span class="tag">Three.js</span>
+              <span class="tag">Strudel</span>
+            </div>
+            <div class="project__links">
+              <a href="https://github.com/liorshahverdi/browser_jockey" target="_blank" rel="noopener" class="project__link">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="https://liorshahverdi.github.io/browser_jockey/" target="_blank" rel="noopener" class="project__link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project__inner">
+          <div class="project__carousel-wrap">
+            <div class="carousel" aria-label="voice-news screenshots">
+              <div class="carousel__track">
+                <div class="carousel__slide"><img src="assets/screenshots/voice-news/1.png" alt="voice-news homepage" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/voice-news/2.png" alt="voice-news dashboard" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/voice-news/3.png" alt="voice-news trends" loading="lazy"></div>
+              </div>
+              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
+              <div class="carousel__dots">
+                <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
+                <button class="carousel__dot" aria-label="Slide 2"></button>
+                <button class="carousel__dot" aria-label="Slide 3"></button>
+              </div>
+            </div>
+          </div>
+          <div class="project__info">
+            <h3 class="project__name font-serif">voice-news</h3>
+            <p class="project__desc">A spoken briefing assembled on device. The pipeline merges feeds from RSS, Hacker News and Reddit, removes duplicate stories, then turns a locally generated script into speech.</p>
+            <div class="project__tags">
+              <span class="tag">Python</span>
+              <span class="tag">Ollama</span>
+              <span class="tag">Kokoro TTS</span>
+              <span class="tag">RSS</span>
+            </div>
+            <div class="project__links">
+              <a href="https://github.com/liorshahverdi/voice-news" target="_blank" rel="noopener" class="project__link">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="https://liorshahverdi.github.io/voice-news/" target="_blank" rel="noopener" class="project__link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project__inner">
+          <div class="project__carousel-wrap">
+            <div class="carousel" aria-label="PDF Audio screenshots">
+              <div class="carousel__track">
+                <div class="carousel__slide"><img src="assets/screenshots/pdf-audio/1.png" alt="PDF Audio CLI help and voices" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/pdf-audio/2.png" alt="PDF Audio conversion in progress" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/pdf-audio/3.png" alt="PDF Audio conversion complete" loading="lazy"></div>
+              </div>
+              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
+              <div class="carousel__dots">
+                <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
+                <button class="carousel__dot" aria-label="Slide 2"></button>
+                <button class="carousel__dot" aria-label="Slide 3"></button>
+              </div>
+            </div>
+          </div>
+          <div class="project__info">
+            <h3 class="project__name font-serif">PDF Audio</h3>
+            <p class="project__desc">An offline pipeline for listening to research papers. It extracts and cleans PDF text, splits it into passages for speech synthesis, then assembles the audio into a lecture.</p>
+            <div class="project__tags">
+              <span class="tag">Python</span>
+              <span class="tag">PyMuPDF</span>
+              <span class="tag">Kokoro TTS</span>
+              <span class="tag">ffmpeg</span>
+            </div>
+            <div class="project__links">
+              <a href="https://github.com/liorshahverdi/pdf-audio" target="_blank" rel="noopener" class="project__link">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="simulation" class="chapter" aria-labelledby="simulation-title">
+      <header>
+        <div class="chapter-meta font-mono"><span>Chapter 04 / 04</span><a href="#projects">Index ↑</a></div>
+        <h2 class="font-serif" id="simulation-title">Simulation &amp; Interactive Systems</h2>
+      </header>
+
+      <article class="project">
+        <div class="project__inner">
+          <div class="project__carousel-wrap">
+            <div class="carousel" aria-label="Trivia Jam screenshots and launch video">
+              <div class="carousel__track">
+                <div class="carousel__slide">
+                  <video class="carousel__video" src="assets/screenshots/trivia-jam/launch.mp4" poster="assets/screenshots/trivia-jam/launch-poster.jpg" muted loop playsinline preload="metadata" aria-label="Trivia Jam product launch video"></video>
+                </div>
+                <div class="carousel__slide"><img src="assets/screenshots/trivia-jam/1.png" alt="Trivia Jam host lobby with game mode and category selection" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/trivia-jam/2.png" alt="Trivia Jam player answer screen" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/trivia-jam/3.png" alt="Trivia Jam host results screen with team scoring" loading="lazy"></div>
+              </div>
+              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
+              <div class="carousel__dots">
+                <button class="carousel__dot carousel__dot--active" aria-label="Launch video"></button>
+                <button class="carousel__dot" aria-label="Slide 2"></button>
+                <button class="carousel__dot" aria-label="Slide 3"></button>
+                <button class="carousel__dot" aria-label="Slide 4"></button>
+              </div>
+            </div>
+          </div>
+          <div class="project__info">
+            <h3 class="project__name font-serif">Trivia Jam</h3>
+            <p class="project__desc">A multiplayer quiz with separate host and player interfaces. WebSockets carry live game updates while a scheduled job refreshes the question bank every six hours.</p>
+            <div class="project__tags">
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Socket.io</span>
+              <span class="tag">Express</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+            <div class="project__links">
+              <a href="https://github.com/liorshahverdi/trivia-jam" target="_blank" rel="noopener" class="project__link">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                GitHub
+              </a>
+              <a href="https://liorshahverdi.github.io/trivia-jam/" target="_blank" rel="noopener" class="project__link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project__inner">
+          <div class="project__carousel-wrap">
+            <div class="carousel" aria-label="Luckaro screenshots and launch video">
+              <div class="carousel__track">
+                <div class="carousel__slide">
+                  <video class="carousel__video" src="assets/screenshots/luckaro/launch.mp4" poster="assets/screenshots/luckaro/launch-poster.jpg" muted loop playsinline preload="metadata" aria-label="Luckaro product launch video"></video>
+                </div>
+                <div class="carousel__slide"><img src="assets/screenshots/luckaro/1.png" alt="Luckaro gameplay" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/luckaro/2.png" alt="Luckaro card selection" loading="lazy"></div>
+                <div class="carousel__slide"><img src="assets/screenshots/luckaro/3.png" alt="Luckaro destruction" loading="lazy"></div>
+              </div>
+              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
+              <div class="carousel__dots">
+                <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
+                <button class="carousel__dot" aria-label="Slide 2"></button>
+                <button class="carousel__dot" aria-label="Slide 3"></button>
+                <button class="carousel__dot" aria-label="Slide 4"></button>
+              </div>
+            </div>
+          </div>
+          <div class="project__info">
+            <h3 class="project__name font-serif">Luckaro</h3>
+            <p class="project__desc">A card game where aim matters as much as the hand. Players launch cards at structures, and a physics engine resolves the collisions as blocks tumble into one another.</p>
+            <div class="project__tags">
+              <span class="tag">Three.js</span>
+              <span class="tag">Cannon-es</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Web Audio</span>
+            </div>
+            <div class="project__links">
+              <a href="https://luckaro.onrender.com/" target="_blank" rel="noopener" class="project__link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article id="flying-wingsuits" class="project" aria-labelledby="wingsuits-title">
+        <div class="project__inner">
+          <div class="project__carousel-wrap">
+            <video class="project__reel" width="960" height="540" controls muted playsinline preload="none"
+              src="assets/screenshots/flying-wingsuits/mountain-tour.mp4"
+              poster="assets/screenshots/flying-wingsuits/poster.jpg"
+              aria-label="Flying Wingsuits gameplay across all ten Mountain Tour courses, in chase and helmet views">
+              <a href="assets/screenshots/flying-wingsuits/mountain-tour.mp4">Watch the Mountain Tour gameplay reel</a>
+            </video>
+          </div>
+          <div class="project__info">
+            <h3 id="wingsuits-title" class="project__name font-serif">Flying Wingsuits</h3>
+            <p class="project__desc">A browser racing game where each dive trades altitude for speed. Choose a line through the gates, land under parachute and race a ghost of your best run. The two tours span 20 courses, including ten based on real roads.</p>
+            <div class="project__tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">WebGL 2</span>
+              <span class="tag">Flight physics</span>
+            </div>
+            <div class="project__links">
+              <a href="/flying_wingsuits/" target="_blank" rel="noopener" class="project__link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Play Flying Wingsuits
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
 
   <!-- Footer -->
   <footer class="footer">
