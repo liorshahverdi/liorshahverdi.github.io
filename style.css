@@ -542,8 +542,20 @@ button {
 .devices > div { min-width: 0; border-top: 1px solid #30363d; padding-top: 1rem; }
 .devices strong { display: block; font: 400 clamp(1rem, 2vw, 1.5rem) 'JetBrains Mono', monospace; color: white; }
 .devices progress { width: 100%; height: 0.65rem; accent-color: #9bd6c5; }
-.sync-demo p { margin: 1rem 0; min-height: 3.2em; }
-.sync-demo img { margin-top: 1rem; width: 100%; aspect-ratio: 3.8; object-fit: cover; object-position: top; }
+.sync-demo p { margin: 1rem 0; }
+.sync-demo .devices { margin-top: 1rem; }
+.sync-screens { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.sync-screens a { color: #a8cbeb; font-size: 0.82rem; }
+.sync-screens a:hover { color: white; }
+.sync-screens img { display: block; width: 100%; margin-top: 0.5rem; aspect-ratio: 1.45; object-fit: cover; border-radius: 5px; }
+/* Crop the two full-screen captures to their relevant controls. */
+.sync-screens a:first-child img { object-position: center 81%; }
+.sync-screens a:nth-child(2) img { object-position: center 8%; }
+.sync-screens a:last-child { grid-column: 1 / -1; }
+.sync-screens a:last-child img { aspect-ratio: 3.8; object-position: top; }
+@media (max-width: 540px) {
+  .sync-screens { grid-template-columns: 1fr; }
+}
 
 .audio-demo {
   --wave: url('assets/audio/briefing.svg');

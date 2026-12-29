@@ -251,17 +251,31 @@
         <div class="project__inner">
           <div class="project__carousel-wrap">
             <figure class="demo-panel sync-demo">
-              <figcaption class="demo-label">Sync simulation · Sample data</figcaption>
-              <h4>One meal, two devices</h4>
-              <div class="devices">
-                <div><span>Android</span><strong>800 kcal</strong><progress max="2000" value="800" aria-label="Phone calories"></progress></div>
-                <div><span>Rust desktop</span><strong>800 kcal</strong><progress max="2000" value="800" aria-label="Desktop calories"></progress></div>
+              <figcaption class="demo-label">Android to desktop · Sample data</figcaption>
+              <h4>One meal log, two devices</h4>
+              <div class="sync-screens">
+                <a href="assets/screenshots/physiq/android-meals.webp" target="_blank" rel="noopener">
+                  Android · Meals ↗
+                  <img src="assets/screenshots/physiq/android-meals.webp" alt="Recent Meals in PhysIQ for Android, including a 210 kcal protein shake" loading="lazy">
+                </a>
+                <a href="assets/screenshots/physiq/android-sync.webp" target="_blank" rel="noopener">
+                  Android · LAN sync ↗
+                  <img src="assets/screenshots/physiq/android-sync.webp" alt="Sync to Desktop screen with the default server address and Sync Now button" loading="lazy">
+                </a>
+                <a href="assets/screenshots/physiq/2.png" target="_blank" rel="noopener">
+                  Rust TUI · Meals ↗
+                  <img src="assets/screenshots/physiq/2.png" alt="Terminal meal log with the same four entries totaling 1,630 kcal" loading="lazy">
+                </a>
               </div>
-              <p role="status">Both devices have breakfast and lunch. The phone is offline.</p>
-              <div class="demo-actions"><button>Log a shake · 210 kcal</button></div>
+              <p>Android lists the newest meal first. The same 210 kcal shake appears at 15:00 in the terminal.</p>
               <details>
-                <summary>View the desktop meal log</summary>
-                <a href="assets/screenshots/physiq/2.png" target="_blank" rel="noopener"><img src="assets/screenshots/physiq/2.png" alt="Open the full PhysIQ terminal meal log in a new tab" loading="lazy"></a>
+                <summary>Try the offline sync simulation</summary>
+                <div class="devices">
+                  <div><span>Android</span><strong>800 kcal</strong><progress max="2000" value="800" aria-label="Phone calories"></progress></div>
+                  <div><span>Rust desktop</span><strong>800 kcal</strong><progress max="2000" value="800" aria-label="Desktop calories"></progress></div>
+                </div>
+                <p role="status">Both devices have breakfast and lunch. The phone is offline.</p>
+                <div class="demo-actions"><button>Log a shake · 210 kcal</button></div>
               </details>
             </figure>
           </div>
