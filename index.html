@@ -254,32 +254,17 @@
       <article class="project">
         <div class="project__inner">
           <div class="project__carousel-wrap">
-            <div class="carousel" aria-label="Browser Jockey performance and screenshots">
-              <div class="carousel__track">
-                <div class="carousel__slide">
-                  <video class="carousel__video" src="assets/screenshots/browser-jockey/performance.mp4" poster="assets/screenshots/browser-jockey/performance.jpg" muted loop playsinline preload="metadata" aria-label="Browser Jockey performance: two decks, live mixing, sequencing and audio visualization"></video>
-                  <div class="reel-controls">
-                    <button type="button" data-playback>Play</button>
-                    <button type="button" data-sound aria-pressed="false">Sound off</button>
-                  </div>
-                </div>
-                <div class="carousel__slide"><img src="assets/screenshots/browser-jockey/1.png" alt="Browser Jockey DJ interface" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/browser-jockey/2.png" alt="Browser Jockey track controls" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/browser-jockey/3.png" alt="Browser Jockey mixer section" loading="lazy"></div>
-              </div>
-              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-              <div class="carousel__dots">
-                <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
-                <button class="carousel__dot" aria-label="Slide 2"></button>
-                <button class="carousel__dot" aria-label="Slide 3"></button>
-                <button class="carousel__dot" aria-label="Slide 4"></button>
+            <div class="performance-reel">
+              <video class="project__reel" width="1920" height="1080" src="assets/screenshots/browser-jockey/performance.mp4" poster="assets/screenshots/browser-jockey/performance.jpg" muted loop playsinline preload="metadata" aria-label="Browser Jockey performance: two decks, live mixing, sequencing and audio visualization"></video>
+              <div class="reel-controls">
+                <button type="button" data-playback>Play</button>
+                <button type="button" data-sound aria-pressed="false">Sound off</button>
               </div>
             </div>
           </div>
           <div class="project__info">
             <h3 class="project__name font-serif">Browser Jockey</h3>
-            <p class="project__desc">A two-deck mixer built on the Web Audio API. Tempo detection and beat snapping help align tracks, while a live coding deck lets performers sequence new patterns alongside recorded audio.</p>
+            <p class="project__desc">A browser-based DJ workstation built on the Web Audio API. Performers can mix two decks, arrange clips on a multitrack timeline, and layer live-coded Strudel patterns over the mix. A 3D oscilloscope visualizes the output in real time.</p>
             <div class="project__tags">
               <span class="tag">JavaScript</span>
               <span class="tag">Web Audio API</span>

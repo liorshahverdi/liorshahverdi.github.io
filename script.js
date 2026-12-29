@@ -403,41 +403,11 @@ document.querySelectorAll('.carousel').forEach(carousel => {
   const total = slides.length;
   let inView = false;
 
-  const controls = carousel.querySelector('.reel-controls');
-  let pausedByUser = false;
-  if (controls) {
-    const video = controls.parentElement.querySelector('video');
-    const playback = controls.querySelector('[data-playback]');
-    const sound = controls.querySelector('[data-sound]');
-    playback.addEventListener('click', () => {
-      pausedByUser = !video.paused;
-      syncVideoPlayback();
-    });
-    video.addEventListener('play', () => { playback.textContent = 'Pause'; });
-    video.addEventListener('pause', () => { playback.textContent = 'Play'; });
-    sound.addEventListener('click', () => {
-      video.muted = !video.muted;
-      if (!video.muted) syncVideoPlayback();
-    });
-    video.addEventListener('volumechange', () => {
-      sound.textContent = video.muted ? 'Sound off' : 'Sound on';
-      sound.setAttribute('aria-pressed', String(!video.muted));
-    });
-  }
-
   function syncVideoPlayback() {
     slides.forEach((slide, idx) => {
       slide.querySelectorAll('video').forEach(video => {
-        if (controls) controls.hidden = idx !== current;
-        if (inView && idx === current && !pausedByUser) {
-          video.play().catch(() => {
-            // Keep manual playback available if the browser blocks autoplay.
-            if (controls && video.paused) controls.querySelector('[data-playback]').textContent = 'Play';
-          });
-        } else {
-          video.pause();
-          if (!inView || idx !== current) video.muted = true;
-        }
+        if (inView && idx === current) video.play().catch(() => {});
+        else video.pause();
       });
     });
   }
@@ -491,12 +461,46 @@ const observer = new IntersectionObserver(
 
 document.querySelectorAll('.project').forEach(el => observer.observe(el));
 
-const reel = document.querySelector('.project__reel');
-if (reel) {
+document.querySelectorAll('.project__reel').forEach(video => {
+  const controls = video.parentElement.querySelector('.reel-controls');
+  let pausedByUser = false;
+
+  function play() {
+    video.play().catch(() => {
+      // Keep the poster and manual controls available when autoplay is blocked.
+      if (video.paused) playback.textContent = 'Play';
+    });
+  }
+
+  const playback = controls?.querySelector('[data-playback]');
+  const sound = controls?.querySelector('[data-sound]');
+  if (controls) {
+    playback.addEventListener('click', () => {
+      pausedByUser = !video.paused;
+      if (pausedByUser) video.pause();
+      else play();
+    });
+    video.addEventListener('play', () => { playback.textContent = 'Pause'; });
+    video.addEventListener('pause', () => { playback.textContent = 'Play'; });
+    sound.addEventListener('click', () => {
+      video.muted = !video.muted;
+      if (!video.muted && !pausedByUser) play();
+    });
+    video.addEventListener('volumechange', () => {
+      sound.textContent = video.muted ? 'Sound off' : 'Sound on';
+      sound.setAttribute('aria-pressed', String(!video.muted));
+    });
+  }
+
   new IntersectionObserver(([entry]) => {
-    if (!entry.isIntersecting) reel.pause();
-  }).observe(reel);
-}
+    if (!entry.isIntersecting) {
+      video.pause();
+      if (controls) video.muted = true;
+    } else if (controls && !pausedByUser) {
+      play();
+    }
+  }).observe(video);
+});
 
 // ========== NAV HIDE/SHOW ON SCROLL ==========
 const nav = document.querySelector('.nav');

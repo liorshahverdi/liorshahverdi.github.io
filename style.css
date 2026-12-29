@@ -495,9 +495,9 @@ button {
   background: #111;
 }
 
-.carousel__slide:has(.reel-controls) { position: relative; }
+.performance-reel { position: relative; }
 
-.reel-controls:not([hidden]) {
+.reel-controls {
   position: absolute;
   top: 0.5rem;
   right: 0.5rem;
