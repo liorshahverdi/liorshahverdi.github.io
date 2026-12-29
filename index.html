@@ -284,20 +284,18 @@
       <article class="project">
         <div class="project__inner">
           <div class="project__carousel-wrap">
-            <div class="carousel" aria-label="voice-news screenshots">
-              <div class="carousel__track">
-                <div class="carousel__slide"><img src="assets/screenshots/voice-news/1.png" alt="voice-news homepage" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/voice-news/2.png" alt="voice-news dashboard" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/voice-news/3.png" alt="voice-news trends" loading="lazy"></div>
-              </div>
-              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-              <div class="carousel__dots">
-                <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
-                <button class="carousel__dot" aria-label="Slide 2"></button>
-                <button class="carousel__dot" aria-label="Slide 3"></button>
-              </div>
-            </div>
+            <figure class="audio-demo briefing">
+              <figcaption>
+                <span class="font-mono">Sample briefing · Local speech synthesis</span>
+                <strong class="font-serif">Inside two new demos</strong>
+              </figcaption>
+              <audio controls preload="metadata" src="assets/audio/briefing.mp3" aria-label="Portfolio news briefing"></audio>
+              <details>
+                <summary>Transcript</summary>
+                <p>Two projects on the portfolio have new demos. First, Browser Jockey. The new recording opens with two tracks playing at the same tempo. Watch the crossfader move to the right, then listen for the brighter notes from the second deck. Near the end, an oscilloscope turns the mix into a three dimensional tunnel.</p>
+                <p>Next, Flying Wingsuits. A single flight reel takes you through ten mountain courses, switching between a chase camera and a view from inside the helmet. Look for the change in scale as the pilot leaves the forest and drops into the ice canyon.</p>
+              </details>
+            </figure>
           </div>
           <div class="project__info">
             <h3 class="project__name font-serif">voice-news</h3>
@@ -325,24 +323,22 @@
       <article class="project">
         <div class="project__inner">
           <div class="project__carousel-wrap">
-            <div class="carousel" aria-label="PDF Audio screenshots">
-              <div class="carousel__track">
-                <div class="carousel__slide"><img src="assets/screenshots/pdf-audio/1.png" alt="PDF Audio CLI help and voices" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/pdf-audio/2.png" alt="PDF Audio conversion in progress" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/pdf-audio/3.png" alt="PDF Audio conversion complete" loading="lazy"></div>
+            <figure class="audio-demo narration">
+              <figcaption>
+                <span class="font-mono">PDF excerpt · Read along</span>
+                <strong class="font-serif">When a reply goes missing</strong>
+              </figcaption>
+              <audio controls preload="metadata" src="assets/audio/retries.mp3" aria-label="When a reply goes missing"></audio>
+              <div class="passages">
+                <p data-start="0">A client sends an order. The server saves it, but the connection drops before the reply arrives.</p>
+                <p data-start="7.2">The client sees a timeout. It cannot tell whether the order was lost or the reply was lost.</p>
+                <p data-start="13.9">To retry safely, the client sends the same request identifier. The server stores that identifier with the order and returns the original result instead of creating a second order.</p>
               </div>
-              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-              <div class="carousel__dots">
-                <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
-                <button class="carousel__dot" aria-label="Slide 2"></button>
-                <button class="carousel__dot" aria-label="Slide 3"></button>
-              </div>
-            </div>
+            </figure>
           </div>
           <div class="project__info">
             <h3 class="project__name font-serif">PDF Audio</h3>
-            <p class="project__desc">An offline pipeline for listening to research papers. It extracts and cleans PDF text, splits it into passages for speech synthesis, then assembles the audio into a lecture.</p>
+            <p class="project__desc">A command-line tool that turns research papers into narrated audio offline. It repairs words split across lines and removes inline citations before sending short passages to a local speech model.</p>
             <div class="project__tags">
               <span class="tag">Python</span>
               <span class="tag">PyMuPDF</span>
@@ -496,6 +492,13 @@
     </div>
   </footer>
 
+  <template id="audio-controls">
+    <div class="audio-controls">
+      <button type="button">Play</button>
+      <input type="range" min="0" value="0" step="0.1">
+      <span class="font-mono"></span>
+    </div>
+  </template>
   <script src="script.js"></script>
 </body>
 </html>

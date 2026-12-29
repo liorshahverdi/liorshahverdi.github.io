@@ -392,6 +392,71 @@
   heroObs.observe(heroEl);
 })();
 
+// ========== AUDIO SAMPLES ==========
+function formatTime(seconds) {
+  const whole = Math.floor(seconds);
+  return `${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, '0')}`;
+}
+
+document.querySelectorAll('.audio-demo').forEach(demo => {
+  const audio = demo.querySelector('audio');
+  const passages = [...demo.querySelectorAll('[data-start]')];
+  const controls = document.querySelector('#audio-controls').content.firstElementChild.cloneNode(true);
+  const play = controls.querySelector('button');
+  const seek = controls.querySelector('input');
+  const time = controls.querySelector('span');
+  const title = audio.getAttribute('aria-label');
+  seek.setAttribute('aria-label', `Seek in ${title}`);
+
+  function update() {
+    const position = audio.currentTime;
+    seek.value = position;
+    seek.style.setProperty('--progress', `${100 * position / audio.duration}%`);
+    time.textContent = `${formatTime(position)} / ${formatTime(audio.duration)}`;
+    seek.setAttribute('aria-valuetext', time.textContent);
+    const active = passages.findLast(p => position >= Number(p.dataset.start));
+    passages.forEach(p => {
+      if (p === active && !audio.ended) p.setAttribute('aria-current', 'true');
+      else p.removeAttribute('aria-current');
+    });
+  }
+
+  function setup() {
+    seek.max = audio.duration;
+    audio.controls = false;
+    audio.after(controls);
+    update();
+  }
+
+  function fallback() {
+    controls.remove();
+    audio.controls = true;
+  }
+
+  seek.addEventListener('input', () => {
+    audio.currentTime = seek.valueAsNumber;
+    update();
+  });
+  play.addEventListener('click', () => {
+    if (audio.paused) audio.play().catch(fallback);
+    else audio.pause();
+  });
+  audio.addEventListener('play', () => {
+    document.querySelectorAll('.audio-demo audio, .performance-reel video').forEach(other => {
+      if (other === audio) return;
+      if (other instanceof HTMLVideoElement) other.muted = true;
+      else other.pause();
+    });
+    play.textContent = 'Pause';
+  });
+  audio.addEventListener('pause', () => { play.textContent = 'Play'; });
+  audio.addEventListener('timeupdate', update);
+  audio.addEventListener('ended', update);
+  audio.addEventListener('error', fallback);
+  if (audio.readyState >= 1) setup();
+  else audio.addEventListener('loadedmetadata', setup, { once: true });
+});
+
 // ========== CAROUSEL ==========
 document.querySelectorAll('.carousel').forEach(carousel => {
   const track = carousel.querySelector('.carousel__track');
@@ -487,6 +552,7 @@ document.querySelectorAll('.project__reel').forEach(video => {
       if (!video.muted && !pausedByUser) play();
     });
     video.addEventListener('volumechange', () => {
+      if (!video.muted) document.querySelectorAll('.audio-demo audio').forEach(audio => audio.pause());
       sound.textContent = video.muted ? 'Sound off' : 'Sound on';
       sound.setAttribute('aria-pressed', String(!video.muted));
     });
