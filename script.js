@@ -523,60 +523,6 @@ document.querySelectorAll('.audio-demo').forEach(demo => {
   else audio.addEventListener('loadedmetadata', setup, { once: true });
 });
 
-// ========== CAROUSEL ==========
-document.querySelectorAll('.carousel').forEach(carousel => {
-  const track = carousel.querySelector('.carousel__track');
-  const slides = carousel.querySelectorAll('.carousel__slide');
-  const dots = carousel.querySelectorAll('.carousel__dot');
-  const prevBtn = carousel.querySelector('.carousel__btn--prev');
-  const nextBtn = carousel.querySelector('.carousel__btn--next');
-  let current = 0;
-  const total = slides.length;
-  let inView = false;
-
-  function syncVideoPlayback() {
-    slides.forEach((slide, idx) => {
-      slide.querySelectorAll('video').forEach(video => {
-        if (inView && idx === current) video.play().catch(() => {});
-        else video.pause();
-      });
-    });
-  }
-
-  function goTo(i) {
-    current = (i + total) % total;
-    track.style.transform = `translateX(-${current * 100}%)`;
-    dots.forEach((d, idx) => d.classList.toggle('carousel__dot--active', idx === current));
-    syncVideoPlayback();
-  }
-
-  if (carousel.querySelector('video')) {
-    new IntersectionObserver(([entry]) => {
-      inView = entry.isIntersecting;
-      syncVideoPlayback();
-    }).observe(carousel);
-  }
-
-  prevBtn?.addEventListener('click', () => goTo(current - 1));
-  nextBtn?.addEventListener('click', () => goTo(current + 1));
-  dots.forEach((dot, idx) => dot.addEventListener('click', () => goTo(idx)));
-
-  // Touch swipe
-  let startX = 0;
-  carousel.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
-  carousel.addEventListener('touchend', e => {
-    const diff = startX - e.changedTouches[0].clientX;
-    if (Math.abs(diff) > 50) goTo(current + (diff > 0 ? 1 : -1));
-  });
-
-  // Keyboard
-  carousel.setAttribute('tabindex', '0');
-  carousel.addEventListener('keydown', e => {
-    if (e.key === 'ArrowLeft') goTo(current - 1);
-    if (e.key === 'ArrowRight') goTo(current + 1);
-  });
-});
-
 // ========== SCROLL REVEAL ==========
 const observer = new IntersectionObserver(
   entries => {
@@ -594,7 +540,7 @@ document.querySelectorAll('.project').forEach(el => observer.observe(el));
 
 document.querySelectorAll('.project__reel').forEach(video => {
   const controls = video.parentElement.querySelector('.reel-controls');
-  let pausedByUser = false;
+  let pausedByUser = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function play() {
     video.play().catch(() => {

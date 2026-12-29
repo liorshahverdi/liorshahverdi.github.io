@@ -97,6 +97,9 @@
               <span class="tag">Image Redaction</span>
               <span class="tag">Render</span>
             </div>
+            <details class="engineering"><summary>Engineering notes</summary>
+              <p>OCR can miss a field even when it reads the next line correctly. The reviewer can add a box directly on the image, so correcting a miss does not depend on extracting the text again.</p>
+            </details>
             <div class="project__links">
               <a href="https://rdctr.onrender.com" target="_blank" rel="noopener" class="project__link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
@@ -165,6 +168,9 @@
               <span class="tag">Typer/Rich</span>
               <span class="tag">Systemd/Launchd</span>
             </div>
+            <details class="engineering"><summary>Engineering notes</summary>
+              <p>Exact search preserves identifiers that embeddings can blur. Semantic retrieval helps when a developer describes a symptom instead of naming a function. In this sample, the context command fit four records into roughly 103 tokens under a 350-token limit.</p>
+            </details>
             <div class="project__links">
               <a href="https://github.com/liorshahverdi/devmemoryindex" target="_blank" rel="noopener" class="project__link">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -178,23 +184,22 @@
       <article class="project">
         <div class="project__inner">
           <div class="project__carousel-wrap">
-            <div class="carousel" aria-label="Markdown Notes product video">
-              <div class="carousel__track">
-                <div class="carousel__slide">
-                  <video class="carousel__video" src="assets/screenshots/markdown-notes/launch.mp4" poster="assets/screenshots/markdown-notes/launch-poster.jpg" muted loop playsinline preload="metadata" aria-label="Markdown Notes product walkthrough video"></video>
-                </div>
-              </div>
-            </div>
+            <video class="project__reel" width="1280" height="720" controls muted playsinline preload="none"
+              src="assets/screenshots/markdown-notes/vault.mp4" poster="assets/screenshots/markdown-notes/vault.jpg"
+              aria-label="Markdown Notes: search a sample vault, render a Mermaid diagram and filter the knowledge graph"></video>
           </div>
           <div class="project__info">
             <h3 class="project__name font-serif">Markdown Notes</h3>
-            <p class="project__desc">A personal wiki that keeps Markdown files as the source of truth. Semantic search retrieves passages from the vault so a local language model can answer questions about the notes.</p>
+            <p class="project__desc">A personal wiki for engineering notes. Search an incident report, see the proposed fix as a Mermaid diagram, then follow related concepts through the knowledge graph.</p>
             <div class="project__tags">
               <span class="tag">SvelteKit</span>
               <span class="tag">TypeScript</span>
               <span class="tag">Mermaid</span>
               <span class="tag">Ollama</span>
             </div>
+            <details class="engineering"><summary>Engineering notes</summary>
+              <p>The diagram lives in a Markdown code block, so the decision and its diagram can change in the same edit. The recording shows library search and graph filtering with the language model offline. Local model queries are a separate workflow.</p>
+            </details>
           </div>
         </div>
       </article>
@@ -209,23 +214,35 @@
       <article class="project">
         <div class="project__inner">
           <div class="project__carousel-wrap">
-            <div class="carousel" aria-label="File Push product video">
-              <div class="carousel__track">
-                <div class="carousel__slide">
-                  <video class="carousel__video" src="assets/screenshots/file-push/launch.mp4" poster="assets/screenshots/file-push/launch-poster.jpg" muted loop playsinline preload="metadata" aria-label="File Push animated product walkthrough video"></video>
+            <figure class="demo-panel transfer">
+              <figcaption class="demo-label">Sample download · GitHub Pages</figcaption>
+              <div>
+                <img src="assets/samples/retries-qr.png" width="164" height="164" loading="lazy" alt="QR code for the same PDF as the download link">
+                <div>
+                  <h4>When a reply goes missing</h4>
+                  <p>Scan with your phone to open the one-page example from PDF Audio.</p>
+                  <a href="assets/samples/retries.pdf" download>Download PDF ↓</a>
                 </div>
               </div>
-            </div>
+              <p>This sample uses a public URL. File Push serves your files directly from your computer.</p>
+              <details>
+                <summary>View the File Push interface</summary>
+                <img src="assets/screenshots/file-push/3.png" loading="lazy" alt="File Push directory with individual downloads, file upload and a ZIP download for the whole folder">
+              </details>
+            </figure>
           </div>
           <div class="project__info">
             <h3 class="project__name font-serif">File Push</h3>
-            <p class="project__desc">A local web server turns a folder into a transfer endpoint. Scan a QR code to upload files or download an archive from another device on the same network, without a cloud intermediary.</p>
+            <p class="project__desc">Share a folder with another device on the same network. A Python server displays a QR code that opens the folder in a phone browser, where you can upload files or download the folder as a ZIP archive.</p>
             <div class="project__tags">
               <span class="tag">Python</span>
               <span class="tag">aiohttp</span>
               <span class="tag">Typer</span>
               <span class="tag">QR Code</span>
             </div>
+            <details class="engineering"><summary>Engineering notes</summary>
+              <p>The QR code carries an address, not the file. That keeps the code small even for large folders. The receiving device must be able to reach the server, so guest Wi-Fi that isolates devices can prevent transfers.</p>
+            </details>
           </div>
         </div>
       </article>
@@ -258,6 +275,9 @@
               <span class="tag">Jetpack Compose</span>
               <span class="tag">Ollama</span>
             </div>
+            <details class="engineering"><summary>Engineering notes</summary>
+              <p>Saving a meal and sending it to another device are separate operations. The phone can record an entry immediately, at the cost of temporarily different totals. The simulation shows that interval before the next sync.</p>
+            </details>
           </div>
         </div>
       </article>
@@ -273,7 +293,7 @@
         <div class="project__inner">
           <div class="project__carousel-wrap">
             <div class="performance-reel">
-              <video class="project__reel" width="1920" height="1080" src="assets/screenshots/browser-jockey/performance.mp4" poster="assets/screenshots/browser-jockey/performance.jpg" muted loop playsinline preload="metadata" aria-label="Browser Jockey performance: two decks, live mixing, sequencing and audio visualization"></video>
+              <video class="project__reel" width="1920" height="1080" src="assets/screenshots/browser-jockey/performance.mp4" poster="assets/screenshots/browser-jockey/performance.jpg" muted loop playsinline preload="none" aria-label="Browser Jockey performance: two decks, live mixing, sequencing and audio visualization"></video>
               <div class="reel-controls">
                 <button type="button" data-playback>Play</button>
                 <button type="button" data-sound aria-pressed="false">Sound off</button>
@@ -286,9 +306,11 @@
             <div class="project__tags">
               <span class="tag">JavaScript</span>
               <span class="tag">Web Audio API</span>
-              <span class="tag">Three.js</span>
               <span class="tag">Strudel</span>
             </div>
+            <details class="engineering"><summary>Engineering notes</summary>
+              <p>Deck meters show the signal before the crossfader. Both can show activity while only one track reaches the mix. The master oscilloscope shows the combined signal, giving the performer a second point to check routing.</p>
+            </details>
             <div class="project__links">
               <a href="https://github.com/liorshahverdi/browser_jockey" target="_blank" rel="noopener" class="project__link">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -328,6 +350,9 @@
               <span class="tag">Kokoro TTS</span>
               <span class="tag">RSS</span>
             </div>
+            <details class="engineering"><summary>Engineering notes</summary>
+              <p>Removing duplicate stories before script generation keeps repeated coverage from crowding out other topics. This sample isolates the final step: the project’s Kokoro synthesizer reads a prepared portfolio briefing.</p>
+            </details>
             <div class="project__links">
               <a href="https://github.com/liorshahverdi/voice-news" target="_blank" rel="noopener" class="project__link">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -367,6 +392,9 @@
               <span class="tag">Kokoro TTS</span>
               <span class="tag">ffmpeg</span>
             </div>
+            <details class="engineering"><summary>Engineering notes</summary>
+              <p>The default chunker groups sentences up to 350 characters and splits longer sentences when necessary. The synthesizer inserts 200 milliseconds of silence between chunks. The portfolio adds the synchronized highlighting.</p>
+            </details>
             <div class="project__links">
               <a href="https://github.com/liorshahverdi/pdf-audio" target="_blank" rel="noopener" class="project__link">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -402,6 +430,9 @@
               <span class="tag">WebGL 2</span>
               <span class="tag">Flight physics</span>
             </div>
+            <details class="engineering"><summary>Engineering notes</summary>
+              <p>World Tour courses derive their turns from road bearings sampled at regular intervals. The game spreads tight corners over more distance to make them flyable. The terrain, obstacles and landing zones are fictional.</p>
+            </details>
             <div class="project__links">
               <a href="/flying_wingsuits/" target="_blank" rel="noopener" class="project__link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
@@ -415,35 +446,22 @@
       <article class="project">
         <div class="project__inner">
           <div class="project__carousel-wrap">
-            <div class="carousel" aria-label="Trivia Jam screenshots and launch video">
-              <div class="carousel__track">
-                <div class="carousel__slide">
-                  <video class="carousel__video" src="assets/screenshots/trivia-jam/launch.mp4" poster="assets/screenshots/trivia-jam/launch-poster.jpg" muted loop playsinline preload="metadata" aria-label="Trivia Jam product launch video"></video>
-                </div>
-                <div class="carousel__slide"><img src="assets/screenshots/trivia-jam/1.png" alt="Trivia Jam host lobby with game mode and category selection" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/trivia-jam/2.png" alt="Trivia Jam player answer screen" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/trivia-jam/3.png" alt="Trivia Jam host results screen with team scoring" loading="lazy"></div>
-              </div>
-              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-              <div class="carousel__dots">
-                <button class="carousel__dot carousel__dot--active" aria-label="Launch video"></button>
-                <button class="carousel__dot" aria-label="Slide 2"></button>
-                <button class="carousel__dot" aria-label="Slide 3"></button>
-                <button class="carousel__dot" aria-label="Slide 4"></button>
-              </div>
-            </div>
+            <video class="project__reel" width="1280" height="720" controls muted playsinline preload="none"
+              src="assets/screenshots/trivia-jam/round.mp4" poster="assets/screenshots/trivia-jam/round.jpg"
+              aria-label="Trivia Jam: synchronized host and player views of a three-player round, voting and scoring"></video>
           </div>
           <div class="project__info">
             <h3 class="project__name font-serif">Trivia Jam</h3>
-            <p class="project__desc">A multiplayer quiz with separate host and player interfaces. WebSockets carry live game updates while a scheduled job refreshes the question bank every six hours.</p>
+            <p class="project__desc">A multiplayer quiz where phones act as controllers. Players join with a room code, vote on a shared question, and watch the host screen update as answers arrive.</p>
             <div class="project__tags">
               <span class="tag">React</span>
               <span class="tag">TypeScript</span>
-              <span class="tag">Socket.io</span>
+              <span class="tag">Socket.IO</span>
               <span class="tag">Express</span>
-              <span class="tag">PostgreSQL</span>
             </div>
+            <details class="engineering"><summary>Engineering notes</summary>
+              <p>The server keeps room state in memory and gives hosts and players 60 seconds to reconnect. A private token lets a returning player reclaim a seat. This handles a dropped connection, but a server restart clears the room.</p>
+            </details>
             <div class="project__links">
               <a href="https://github.com/liorshahverdi/trivia-jam" target="_blank" rel="noopener" class="project__link">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -461,34 +479,22 @@
       <article class="project">
         <div class="project__inner">
           <div class="project__carousel-wrap">
-            <div class="carousel" aria-label="Luckaro screenshots and launch video">
-              <div class="carousel__track">
-                <div class="carousel__slide">
-                  <video class="carousel__video" src="assets/screenshots/luckaro/launch.mp4" poster="assets/screenshots/luckaro/launch-poster.jpg" muted loop playsinline preload="metadata" aria-label="Luckaro product launch video"></video>
-                </div>
-                <div class="carousel__slide"><img src="assets/screenshots/luckaro/1.png" alt="Luckaro gameplay" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/luckaro/2.png" alt="Luckaro card selection" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/luckaro/3.png" alt="Luckaro destruction" loading="lazy"></div>
-              </div>
-              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-              <div class="carousel__dots">
-                <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
-                <button class="carousel__dot" aria-label="Slide 2"></button>
-                <button class="carousel__dot" aria-label="Slide 3"></button>
-                <button class="carousel__dot" aria-label="Slide 4"></button>
-              </div>
-            </div>
+            <video class="project__reel" width="1280" height="720" controls muted playsinline preload="none"
+              src="assets/screenshots/luckaro/impact.mp4" poster="assets/screenshots/luckaro/impact.jpg"
+              aria-label="Luckaro gameplay: select a card, aim at the supports and bring down a tower"></video>
           </div>
           <div class="project__info">
             <h3 class="project__name font-serif">Luckaro</h3>
-            <p class="project__desc">A card game where aim matters as much as the hand. Players launch cards at structures, and a physics engine resolves the collisions as blocks tumble into one another.</p>
+            <p class="project__desc">A physics game where every shot also builds a poker hand. Pick a card for its scoring potential, then aim for the support that will bring down the tower.</p>
             <div class="project__tags">
-              <span class="tag">Three.js</span>
-              <span class="tag">Cannon-es</span>
+              <span class="tag">p5.js</span>
+              <span class="tag">Matter.js</span>
               <span class="tag">JavaScript</span>
               <span class="tag">Web Audio</span>
             </div>
+            <details class="engineering"><summary>Engineering notes</summary>
+              <p>The slingshot caps the drag at 120 game pixels. Below that limit, doubling the pull quadruples launch speed: both the drag vector and its power multiplier grow with distance. Matter.js then resolves the collisions.</p>
+            </details>
             <div class="project__links">
               <a href="https://luckaro.onrender.com/" target="_blank" rel="noopener" class="project__link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>

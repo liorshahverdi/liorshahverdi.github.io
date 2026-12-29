@@ -443,7 +443,7 @@ button {
   white-space: pre-wrap;
 }
 
-/* ========== CAROUSEL ========== */
+/* ========== PROJECT MEDIA ========== */
 .project__reel {
   display: block;
   width: 100%;
@@ -452,48 +452,29 @@ button {
   background: #111;
 }
 
-.carousel {
-  position: relative;
-  overflow: hidden;
-  border-radius: 8px;
-  aspect-ratio: 16 / 9;
-  background: #111;
-  border: 1px solid #1a1a1a;
-  transition: border-color 0.3s;
+.engineering {
+  border-top: 1px solid #272d34;
+  margin-bottom: 1rem;
+  color: #b9c1ca;
+  font-size: 0.9rem;
 }
-
-.carousel:hover {
-  border-color: rgba(59, 130, 246, 0.3);
+.engineering summary {
+  padding: 0.8rem 0;
+  cursor: pointer;
+  color: #a8cbeb;
 }
-
-.carousel__track {
-  display: flex;
-  height: 100%;
-  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-  will-change: transform;
-}
-
-.carousel__slide {
-  flex: 0 0 100%;
-  min-width: 0;
+.engineering summary:hover, .transfer a:hover { color: #fff; }
+.transfer > div {
   display: flex;
   align-items: center;
-  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin: 1.5rem 0;
 }
-
-.carousel__slide img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.carousel__slide video,
-.carousel__video {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  background: #111;
-}
+.transfer > div > div { flex: 1 1 12rem; }
+.transfer h4 { margin: 0 0 0.6rem; }
+.transfer a { display: inline-block; color: #a8cbeb; padding: 0.75rem 0; }
+.transfer > p { border-top: 1px solid #30363d; padding-top: 1rem; font-size: 0.82rem; }
 
 .demo-panel {
   background: #101317;
@@ -640,87 +621,6 @@ button {
 .reel-controls button { padding: 0.5rem 0.75rem; }
 .reel-controls button + button { border-left: 1px solid #ffffff40; }
 .reel-controls button:hover, .reel-controls [aria-pressed="true"] { color: #84e9ff; }
-
-/* Placeholder for missing screenshots */
-.carousel__placeholder {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(135deg, #111 0%, #181818 100%);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.85rem;
-  color: #333;
-}
-
-.carousel__btn {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background: rgba(10, 10, 10, 0.7);
-  border: 1px solid #333;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  opacity: 0;
-  transition: opacity 0.2s, background 0.2s;
-  z-index: 2;
-}
-
-.carousel:hover .carousel__btn {
-  opacity: 1;
-}
-
-.carousel__btn:hover {
-  background: rgba(59, 130, 246, 0.3);
-  border-color: rgba(59, 130, 246, 0.5);
-}
-
-.carousel__btn svg {
-  width: 18px;
-  height: 18px;
-  stroke: #ededed;
-  fill: none;
-  stroke-width: 2;
-}
-
-.carousel__btn--prev {
-  left: 12px;
-}
-
-.carousel__btn--next {
-  right: 12px;
-}
-
-.carousel__dots {
-  position: absolute;
-  bottom: 12px;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  gap: 6px;
-  z-index: 2;
-}
-
-.carousel__dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.25);
-  border: none;
-  padding: 0;
-  cursor: pointer;
-  transition: background 0.2s, transform 0.2s;
-}
-
-.carousel__dot--active {
-  background: #3b82f6;
-  transform: scale(1.2);
-}
 
 /* ========== FOOTER ========== */
 .footer {
