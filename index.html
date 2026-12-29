@@ -77,22 +77,15 @@
       <article class="project">
         <div class="project__inner">
           <div class="project__carousel-wrap">
-            <div class="carousel" aria-label="rdctr screenshots">
-              <div class="carousel__track">
-                <div class="carousel__slide"><img src="assets/screenshots/rdctr/1.png" alt="rdctr upload screen with detection sensitivity controls" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/rdctr/2.png" alt="rdctr review table showing detected PHI and PII regions over a synthetic intake image" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/rdctr/3.png" alt="rdctr redacted output with download and manual redaction controls" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/rdctr/4.png" alt="Synthetic intake image after rdctr manual redaction cleanup" loading="eager"></div>
+            <figure class="demo-panel redaction">
+              <div class="demo-label"><span>OCR review</span><span>After cleanup</span></div>
+              <div class="compare">
+                <img src="assets/screenshots/rdctr/redacted.png" width="855" height="412" alt="After manual cleanup, black boxes cover the identifiers and barcode.">
+                <img src="assets/screenshots/rdctr/review.png" alt="OCR selections on a synthetic form miss the medical record number and phone number.">
+                <input type="range" value="50" aria-label="Percentage of the OCR review visible" aria-describedby="review-note">
               </div>
-              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-              <div class="carousel__dots">
-                <button class="carousel__dot carousel__dot--active" aria-label="Upload screen"></button>
-                <button class="carousel__dot" aria-label="Detection review"></button>
-                <button class="carousel__dot" aria-label="Redacted output"></button>
-                <button class="carousel__dot" aria-label="Synthetic PHI redaction example"></button>
-              </div>
-            </div>
+              <figcaption id="review-note">Drag to compare. On this synthetic form, the reviewer caught a phone number the detector missed.</figcaption>
+            </figure>
           </div>
           <div class="project__info">
             <h3 class="project__name font-serif">rdctr</h3>
@@ -117,24 +110,53 @@
       <article class="project">
         <div class="project__inner">
           <div class="project__carousel-wrap">
-            <div class="carousel" aria-label="DevMemoryIndex screenshots">
-              <div class="carousel__track">
-                <div class="carousel__slide"><img src="assets/screenshots/devmemoryindex/1.png" alt="DevMemoryIndex hybrid search results across MCP docs, source files, and commits" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/devmemoryindex/2.png" alt="DevMemoryIndex AI-ready context builder output for agent prompts" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/devmemoryindex/3.png" alt="DevMemoryIndex memory store health dashboard with type breakdown and maintenance signals" loading="lazy"></div>
+            <figure class="demo-panel memory-demo">
+              <figcaption class="demo-label">CLI replay · Sample repository</figcaption>
+              <h4>Why did a retry create two orders?</h4>
+              <div class="demo-actions" role="group" aria-label="Replay steps">
+                <button aria-pressed="true">Ingest</button>
+                <button aria-pressed="false">Search</button>
+                <button aria-pressed="false">Context</button>
+                <button aria-pressed="false">Health</button>
               </div>
-              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-              <div class="carousel__dots">
-                <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
-                <button class="carousel__dot" aria-label="Slide 2"></button>
-                <button class="carousel__dot" aria-label="Slide 3"></button>
+              <div class="terminal font-mono">
+                <div><code>$ devmemory ingest --source git</code>+3 Git commits
+                  <code>$ devmemory ingest --source markdown</code>+1 Markdown note</div>
+                <div hidden><code>$ devmemory search "duplicate orders" --limit 3</code>
+                  <p>cf0cdaa4 · Prevent duplicate orders on retry</p>
+                  <p>dd78a48d · Reproduce duplicate orders after a timeout</p>
+                  <p>41b5d27b · design</p>
+                </div>
+                <div hidden><code>$ devmemory context "duplicate orders" --tokens 350</code>
+                  <p>Relevant Past Solutions</p>
+                  <p>[git_commit] Prevent duplicate orders on retry</p>
+                  <p>[git_commit] Reproduce duplicate orders after a timeout</p>
+                  <p>4 memories · ~103 tokens</p>
+                </div>
+                <div hidden><code>$ devmemory health</code>
+                  <p>4 total, 4 active, 0 deprecated</p>
+                  <p>git_commit · 3</p><p>markdown_note · 1</p>
+                </div>
               </div>
-            </div>
+              <div class="demo-actions"><button class="run-demo">Play walkthrough</button><span>Summarized output</span></div>
+              <details>
+                <summary>What the repository revealed</summary>
+                <p>A lost reply led the client to submit the same order twice. The fix was to store a request ID with each order and return the original result on retry.</p>
+              </details>
+              <details>
+                <summary>Retrieval architecture</summary>
+                <ol class="pipeline">
+                  <li>Git commits + Markdown notes</li>
+                  <li>Local LanceDB index</li>
+                  <li>Keyword + semantic search</li>
+                  <li>Context for CLI, REST and MCP clients</li>
+                </ol>
+              </details>
+            </figure>
           </div>
           <div class="project__info">
             <h3 class="project__name font-serif">DevMemoryIndex</h3>
-            <p class="project__desc">Why did a piece of code change? DevMemoryIndex connects Git history with terminal commands, notes and agent sessions in a local LanceDB index. Developers and coding agents can search by exact identifier or by meaning.</p>
+            <p class="project__desc">DevMemoryIndex connects Git history, terminal commands, notes and agent sessions in a local LanceDB index. Hybrid search finds both exact identifiers and related decisions, then assembles the results into a context window sized for a coding agent.</p>
             <div class="project__tags">
               <span class="tag">Python 3.12</span>
               <span class="tag">LanceDB</span>
@@ -211,20 +233,20 @@
       <article class="project">
         <div class="project__inner">
           <div class="project__carousel-wrap">
-            <div class="carousel" aria-label="PhysIQ screenshots">
-              <div class="carousel__track">
-                <div class="carousel__slide"><img src="assets/screenshots/physiq/1.png" alt="PhysIQ dashboard" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/physiq/2.png" alt="PhysIQ meals tracking" loading="lazy"></div>
-                <div class="carousel__slide"><img src="assets/screenshots/physiq/3.png" alt="PhysIQ activities view" loading="lazy"></div>
+            <figure class="demo-panel sync-demo">
+              <figcaption class="demo-label">Sync simulation · Sample data</figcaption>
+              <h4>One meal, two devices</h4>
+              <div class="devices">
+                <div><span>Android</span><strong>800 kcal</strong><progress max="2000" value="800" aria-label="Phone calories"></progress></div>
+                <div><span>Rust desktop</span><strong>800 kcal</strong><progress max="2000" value="800" aria-label="Desktop calories"></progress></div>
               </div>
-              <button class="carousel__btn carousel__btn--prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
-              <button class="carousel__btn carousel__btn--next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
-              <div class="carousel__dots">
-                <button class="carousel__dot carousel__dot--active" aria-label="Slide 1"></button>
-                <button class="carousel__dot" aria-label="Slide 2"></button>
-                <button class="carousel__dot" aria-label="Slide 3"></button>
-              </div>
-            </div>
+              <p role="status">Both devices have breakfast and lunch. The phone is offline.</p>
+              <div class="demo-actions"><button>Log a shake · 210 kcal</button></div>
+              <details>
+                <summary>View the desktop meal log</summary>
+                <a href="assets/screenshots/physiq/2.png" target="_blank" rel="noopener"><img src="assets/screenshots/physiq/2.png" alt="Open the full PhysIQ terminal meal log in a new tab" loading="lazy"></a>
+              </details>
+            </figure>
           </div>
           <div class="project__info">
             <h3 class="project__name font-serif">PhysIQ</h3>

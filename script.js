@@ -392,6 +392,72 @@
   heroObs.observe(heroEl);
 })();
 
+// ========== PROJECT DEMONSTRATIONS ==========
+const comparison = document.querySelector('.compare input');
+comparison.addEventListener('input', () => {
+  comparison.parentElement.style.setProperty('--split', `${comparison.value}%`);
+});
+
+function setupMemoryReplay(panel) {
+  const steps = panel.querySelectorAll('[aria-pressed]');
+  const excerpts = panel.querySelectorAll('.terminal > div');
+  const play = panel.querySelector('.run-demo');
+  let timer;
+  let current = 0;
+
+  function show(index) {
+    current = index;
+    steps.forEach((step, i) => {
+      step.setAttribute('aria-pressed', String(i === index));
+      excerpts[i].hidden = i !== index;
+    });
+  }
+
+  function stop() {
+    clearInterval(timer);
+    timer = null;
+    play.textContent = current === steps.length - 1 ? 'Replay' : 'Play walkthrough';
+  }
+
+  steps.forEach((step, i) => step.addEventListener('click', () => {
+    show(i);
+    stop();
+  }));
+  play.addEventListener('click', () => {
+    if (timer) return stop();
+    if (current === steps.length - 1) show(0);
+    play.textContent = 'Pause';
+    timer = setInterval(() => {
+      show(current + 1);
+      if (current === steps.length - 1) stop();
+    }, 6000);
+  });
+}
+setupMemoryReplay(document.querySelector('.memory-demo'));
+
+function setupSyncDemo(panel) {
+  const button = panel.querySelector('button');
+  const devices = panel.querySelectorAll('.devices > div');
+  const status = panel.querySelector('[role="status"]');
+  const states = [
+    { totals: [800, 800], message: status.textContent, action: button.textContent },
+    { totals: [1010, 800], message: 'The phone saved the shake locally. The desktop still has two meals.', action: 'Reconnect and sync over LAN' },
+    { totals: [1010, 1010], message: 'Both devices now show three entries. The shake added 210 kcal to the desktop total.', action: 'Reset simulation' },
+  ];
+  let index = 0;
+  button.addEventListener('click', () => {
+    index = (index + 1) % states.length;
+    const { totals, message, action } = states[index];
+    devices.forEach((device, i) => {
+      device.querySelector('strong').textContent = `${totals[i]} kcal`;
+      device.querySelector('progress').value = totals[i];
+    });
+    status.textContent = message;
+    button.textContent = action;
+  });
+}
+setupSyncDemo(document.querySelector('.sync-demo'));
+
 // ========== AUDIO SAMPLES ==========
 function formatTime(seconds) {
   const whole = Math.floor(seconds);
