@@ -403,15 +403,40 @@ document.querySelectorAll('.carousel').forEach(carousel => {
   const total = slides.length;
   let inView = false;
 
+  const controls = carousel.querySelector('.reel-controls');
+  let pausedByUser = false;
+  if (controls) {
+    const video = controls.parentElement.querySelector('video');
+    const playback = controls.querySelector('[data-playback]');
+    const sound = controls.querySelector('[data-sound]');
+    playback.addEventListener('click', () => {
+      pausedByUser = !video.paused;
+      syncVideoPlayback();
+    });
+    video.addEventListener('play', () => { playback.textContent = 'Pause'; });
+    video.addEventListener('pause', () => { playback.textContent = 'Play'; });
+    sound.addEventListener('click', () => {
+      video.muted = !video.muted;
+      if (!video.muted) syncVideoPlayback();
+    });
+    video.addEventListener('volumechange', () => {
+      sound.textContent = video.muted ? 'Sound off' : 'Sound on';
+      sound.setAttribute('aria-pressed', String(!video.muted));
+    });
+  }
+
   function syncVideoPlayback() {
     slides.forEach((slide, idx) => {
       slide.querySelectorAll('video').forEach(video => {
-        if (inView && idx === current) {
+        if (controls) controls.hidden = idx !== current;
+        if (inView && idx === current && !pausedByUser) {
           video.play().catch(() => {
-            // Autoplay can be blocked in some browsers; the poster remains visible.
+            // Keep manual playback available if the browser blocks autoplay.
+            if (controls && video.paused) controls.querySelector('[data-playback]').textContent = 'Play';
           });
         } else {
           video.pause();
+          if (!inView || idx !== current) video.muted = true;
         }
       });
     });

@@ -495,6 +495,23 @@ button {
   background: #111;
 }
 
+.carousel__slide:has(.reel-controls) { position: relative; }
+
+.reel-controls:not([hidden]) {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: flex;
+  border: 1px solid #ffffff40;
+  border-radius: 6px;
+  background: #090c12e6;
+  font-size: 0.75rem;
+}
+
+.reel-controls button { padding: 0.5rem 0.75rem; }
+.reel-controls button + button { border-left: 1px solid #ffffff40; }
+.reel-controls button:hover, .reel-controls [aria-pressed="true"] { color: #84e9ff; }
+
 /* Placeholder for missing screenshots */
 .carousel__placeholder {
   width: 100%;
