@@ -4,31 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>Flying Wingsuits · Razor Gorge</title>
-  <script type="module" crossorigin src="./assets/index-C9u__J28.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BcTCLoh0.css">
+  <script type="module" crossorigin src="./assets/index-Ds5uNSwS.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DED4KmXx.css">
 </head>
 <body>
   <canvas aria-hidden="true"></canvas>
   <header>
-    <div class="brand"><svg width="48" height="26" viewBox="0 0 54 28" fill="currentColor" aria-hidden="true"><path d="M0 2h19l8 9 8-9h19L27 27 12 13h9l6 6L39 7h-3l-9 9L15 6h-4l5 5H9Z"/></svg> Flying Wingsuits</div>
+    <button id="home" aria-label="Home" title="Home"></button>
     <button id="tour" aria-label="Open mountain tour and world map">Tours · 0/20</button>
     <select id="course-picker" aria-label="Choose a course">
       <optgroup id="stages" label="Mountain tour · manual turns"></optgroup>
       <optgroup id="world-stages" label="World tour · real roads"></optgroup>
       <option value="needle">Practice · Needle Pass</option>
       <option value="lab">Training · Flight Lab</option>
-      <optgroup label="Classic · original layouts">
-        <option value="classic-razor">Classic · Razor Gorge</option>
-        <option value="classic-granite">Classic · Granite Run</option>
-        <option value="classic-knife">Classic · Knife Edge</option>
-        <option value="classic-needle">Classic · Needle Pass</option>
-      </optgroup>
-      <optgroup id="previous-terrain" label="Previous terrain · open valley"></optgroup>
-      <optgroup id="previous-flight" label="Previous flight · earlier physics"></optgroup>
-      <optgroup id="easy-rings" label="Easy rings · manual turns"></optgroup>
-      <optgroup id="single-tour" label="Single fork · assisted turns"></optgroup>
-      <optgroup id="scenic-tour" label="Scenic · easier layouts · assisted turns"></optgroup>
-      <optgroup id="original-tour" label="Original tour · assisted turns"></optgroup>
     </select>
     <nav><label><input id="motion" type="checkbox"> Steady camera</label><a href="./credits.txt" target="_blank" rel="noopener">Credits ↗</a></nav>
   </header>
@@ -44,22 +32,21 @@
   </dialog>
   <dialog id="deck" aria-label="Flight deck">
     <div class="deck-head"><h2>Flight deck</h2><button id="deck-close">Close ×</button></div>
-    <div class="deck-tabs"><button data-mode="race">Race</button><button data-mode="explore">Explore</button><button data-mode="extreme">Extreme</button></div>
+    <div class="deck-tabs"><button data-mode="race">Race</button><button data-mode="extreme">Extreme</button></div>
     <p id="mode-description"></p>
     <div class="deck-cols">
       <div>
-        <div id="explore-options" hidden></div>
+        <fieldset id="deck-steering" class="steering"></fieldset>
         <label id="launch-label">Launch<select id="launch-type"><option value="cliff">Cliff · Free run</option><option value="scramble">Rock scramble</option><option value="helicopter">Helicopter</option><option value="plane">Airplane</option><option value="balloon">Balloon</option><option value="formation">Formation</option></select></label>
         <label>Conditions<select id="weather"><option value="clear">Clear</option><option value="thermal">Thermals</option><option value="storm">Storm</option><option value="snow">Snow</option><option value="fog">Fog</option><option value="sunset">Sunset</option><option value="night">Night</option></select></label>
         <label><input type="checkbox" id="simulation"> Body control · Q / E / X / C</label>
-        <label id="manual-label" hidden><input type="checkbox" id="manual" checked> Manual chute · Explore</label>
         <small id="manual-note"></small>
       </div>
       <div><div id="career"></div><button id="club-open">Multiplayer &amp; daily race →</button><small>Race a friend’s ghost or join a LAN room with standard race settings.</small></div>
     </div>
     <div class="deck-foot"><button id="restore">Race defaults</button><button id="apply">Apply →</button></div>
   </dialog>
-  <button id="deploy" hidden>Deploy ↓</button><div id="rush" hidden></div>
+  <button id="deploy" hidden><svg aria-hidden="true" viewBox="0 0 32 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 14a14 12 0 0 1 28 0Q26 10 22 14 16 10 10 14 6 10 2 14ZM10 14Q10 4 16 2Q22 4 22 14M3 14l11 11h4l11-11M10 14l5 11m7-11-5 11"/></svg>Deploy</button><div id="rush" hidden></div>
   <main>
     <div id="instruments" hidden>
       <div id="markers"></div>
@@ -72,17 +59,30 @@
         <div class="track"><progress max="4500" value="0" aria-label="Course progress"></progress><svg class="race-only" viewBox="0 0 220 24" preserveAspectRatio="none" aria-hidden="true"><path id="profile"/><path id="flown" pathLength="1"/><circle id="position" r="4"/></svg></div>
         <div id="advice"></div>
         <div id="condition"></div>
+        <div id="crossing" hidden></div>
       </section>
       <div id="skim-band" hidden aria-label="Height above skim lane"><b></b><i></i><span>12 m</span></div>
       <section class="timing race-only"><span class="kicker" id="record"></span><div id="time"></div><span id="split"></span></section>
       <svg id="line-map" viewBox="0 0 120 120" aria-label="Route from launch to finish">
+        <circle cx="60" cy="60" r="59" fill="none" stroke="#ffffff4d"/>
+        <path d="M60 1v5M60 119v-5M1 60h6m112 0h-6" stroke="#fff" opacity=".7" stroke-width="2"/>
         <path id="map-course"/><path id="map-left"/><g id="map-branches" fill="none" stroke-width="2.5" stroke-linejoin="round"></g>
         <rect id="map-end" width="7" height="7" fill="white"/>
         <path id="map-pilot" d="M0 -8 L6 5 L0 3 L-6 5 Z"/>
       </svg>
       <section class="speed"><span class="kicker" id="action"></span>
-        <div><b id="speed"></b> <span id="units">km/h</span></div>
-        <span>Alt <strong id="altitude"></strong> m</span> <span id="near">Clear <strong id="clearance"></strong> m</span>
+        <div class="dial">
+          <svg viewBox="0 0 100 84" aria-hidden="true" fill="none">
+            <path d="M18 82a45 45 0 1 1 64 0" stroke="#ffffff4d" stroke-width="3"/>
+            <path d="M23 77a38 38 0 1 1 54 0" stroke="#ffffff9c" stroke-width="4" pathLength="32" stroke-dasharray=".18 .82"/>
+            <path id="airspeed" d="M18 82a45 45 0 1 1 64 0" stroke="currentColor" stroke-width="3" pathLength="1" stroke-dasharray="0 1"/>
+          </svg>
+          <b id="speed"></b><span id="units">km/h</span>
+        </div>
+        <div class="levels">
+          <div>Alt <span><strong id="altitude"></strong> m</span></div>
+          <div id="near">Clear <span><strong id="clearance"></strong> m</span></div>
+        </div>
       </section>
       <section class="power race-only">
         <div id="pickup-note"></div><div id="score"></div><div id="refill">Skim within 12 m to refill</div>
@@ -103,13 +103,19 @@
       <div id="touch-controls" aria-label="Flight controls">
         <button id="pause" aria-label="Pause"><svg width="16" height="18" viewBox="0 0 16 18" fill="currentColor" aria-hidden="true"><path d="M1 1h5v16H1zM10 1h5v16h-5z"/></svg></button>
         <div id="stick" aria-label="Drag left or right to bank, up to dive, down to pull up">
-          <span>Dive</span><span>Pull up</span><i id="thumb"></i><i id="bank-mark" hidden aria-hidden="true"></i>
+          <svg class="bezel" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+            <circle cx="60" cy="60" r="59.4" stroke="white" opacity=".35"/>
+            <circle cx="60" cy="60" r="55" stroke="white" opacity=".55" stroke-width="3" pathLength="48" stroke-dasharray=".15 .85"/>
+            <path d="M60 1v9m0 100v9M1 60h9m100 0h9" stroke="white" stroke-width="1.6"/>
+          </svg>
+          <span>Dive</span><span>Pull up</span>
+          <i id="thumb"><svg viewBox="0 0 44 18" aria-hidden="true"><path fill="currentColor" d="M0 0h15l7 8 7-8h15l-5 4h-8l-9 10-9-10H5zm7 6h6l8 11-9-7h-1zm30 0h-6l-8 11 9-7h1z"/></svg></i><i id="bank-mark" hidden aria-hidden="true"></i>
         </div>
         <div id="triggers">
           <button class="race-only" data-hold="trick">Roll</button>
           <button data-hold="flare">Flare</button>
           <button class="race-only" data-hold="burst">
-            <span><svg aria-hidden="true" width="19" height="14" viewBox="0 0 19 14"><path d="M2 1l6 6-6 6m8-12 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3"/></svg><span id="burst-label">Burst</span></span>
+            <span><svg aria-hidden="true" width="19" height="14" viewBox="0 0 19 14"><path d="M0 0h6l5 7-9 7H0l6-7zm9 0h5l5 7-9 7H8l6-7z" fill="currentColor"/></svg><span id="burst-label">Burst</span></span>
             <small id="burst-tip">Tap or hold</small>
           </button>
         </div>
@@ -138,7 +144,7 @@
       </div>
     </div>
     <article>
-      <button id="deck-open">Flight deck · Modes &amp; gear</button><div id="flight-kind"></div>
+      <div class="brief-actions"><button id="watch-course" hidden>▶ Preview</button><button id="deck-open">Flight deck · Modes &amp; gear</button></div><div id="flight-kind"></div>
       <div class="view-row"><span class="kicker" id="eyebrow">Expert &nbsp; / &nbsp; 11 gates &nbsp; / &nbsp; 4.5 km</span>
         <button id="view-mode" title="Change camera (V)" aria-label="Helmet camera" aria-pressed="true"><svg width="16" height="14" viewBox="0 0 22 16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="1" width="20" height="14" rx="3"/><circle cx="14" cy="8" r="4"/><path d="M4 5h3M4 8h3"/></svg><span>Helmet</span></button></div>
       <h1 id="status" role="status">Needle <br>Pass<span>.</span></h1>
@@ -150,6 +156,7 @@
         <div><strong>After the final gate</strong> <span class="pull-touch">Swipe down on the right half of the screen to open your parachute, or tap <b>Deploy</b>.</span><span class="pull-keys">Press <b>P</b> to deploy your parachute.</span><span class="pull-pad">Click <b>R3</b> to deploy your parachute.</span></div>
         <div><strong>At 8 m</strong> Hold <b class="pull-touch">Flare</b><b class="pull-keys">Space</b><b class="pull-pad">LT</b> until touchdown.</div>
       </aside>
+      <fieldset id="pause-steering" class="steering"></fieldset>
       <button id="start"><span>View launch</span> <kbd>Enter</kbd> <i>➜</i></button>
       <button id="practice-landing" hidden>Practice landing</button>
       <button id="retry">Restart</button>
