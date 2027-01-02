@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>Flying Wingsuits · Razor Gorge</title>
-  <script type="module" crossorigin src="./assets/index-KvrIL4co.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CpRQufo_.css">
+  <script type="module" crossorigin src="./assets/index--8JXF4pZ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DKYFpouc.css">
 </head>
 <body>
   <canvas aria-hidden="true"></canvas>
@@ -41,7 +41,8 @@
       <div>
         <fieldset id="deck-steering" class="steering"></fieldset>
         <label id="launch-label">Launch<select id="launch-type"><option value="cliff">Cliff · Free run</option><option value="scramble">Rock scramble</option><option value="helicopter">Helicopter</option><option value="plane">Airplane</option><option value="balloon">Balloon</option><option value="formation">Formation</option></select></label>
-        <label>Conditions<select id="weather"><option value="clear">Clear</option><option value="thermal">Thermals</option><option value="storm">Storm</option><option value="snow">Snow</option><option value="fog">Fog</option><option value="sunset">Sunset</option><option value="night">Night</option></select></label>
+        <label>Conditions<select id="weather" aria-describedby="forecast"><option value="clear">Clear</option><option value="thermal">Thermals</option><option value="storm">Storm</option><option value="snow">Snow</option><option value="fog">Fog</option><option value="sunset">Sunset</option><option value="night">Night</option></select></label>
+        <small id="forecast" aria-live="polite"></small>
         <label><input type="checkbox" id="simulation"> Body control · Q / E / X / C</label>
         <small id="manual-note"></small>
       </div>
