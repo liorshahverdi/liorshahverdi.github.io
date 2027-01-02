@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>Flying Wingsuits · Razor Gorge</title>
-  <script type="module" crossorigin src="./assets/index-D6HgEtGs.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BPG9d14y.css">
+  <script type="module" crossorigin src="./assets/index-KvrIL4co.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CpRQufo_.css">
 </head>
 <body>
   <canvas aria-hidden="true"></canvas>
@@ -32,7 +32,10 @@
   </dialog>
   <dialog id="deck" aria-label="Flight deck">
     <div class="deck-head"><h2>Flight deck</h2><button id="deck-close">Close ×</button></div>
-    <div class="deck-tabs"><button data-mode="race">Race</button><button data-mode="extreme">Extreme</button></div>
+    <div class="deck-tabs" role="group" aria-label="Flight mode">
+      <button data-mode="race">Race</button><button data-mode="casual">Casual</button>
+      <button data-mode="freestyle">Freestyle</button><button data-mode="extreme">Extreme</button>
+    </div>
     <p id="mode-description"></p>
     <div class="deck-cols">
       <div>
@@ -149,8 +152,11 @@
         <button id="view-mode" title="Change camera (V)" aria-label="Helmet camera" aria-pressed="true"><svg width="16" height="14" viewBox="0 0 22 16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="1" width="20" height="14" rx="3"/><circle cx="14" cy="8" r="4"/><path d="M4 5h3M4 8h3"/></svg><span>Helmet</span></button></div>
       <h1 id="status" role="status">Needle <br>Pass<span>.</span></h1>
       <p id="hint">Start straight. Bank right through the first flags, then left to the wall. Fly under the arch and pull up on exit.</p>
+      <div id="coach-note" hidden></div>
       <div id="route-tip" hidden></div>
       <button id="next-level" hidden></button>
+      <div id="cup-progress" hidden></div>
+      <div id="academy-host"></div>
       <div id="results"></div>
       <aside id="landing-brief" aria-label="How to land">
         <div><strong>After the final gate</strong> <span class="pull-touch">Swipe down on the right half of the screen to open your parachute, or tap <b>Deploy</b>.</span><span class="pull-keys">Press <b>P</b> to deploy your parachute.</span><span class="pull-pad">Click <b>R3</b> to deploy your parachute.</span></div>
